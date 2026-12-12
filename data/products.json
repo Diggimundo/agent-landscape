@@ -3954,13 +3954,13 @@
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/volcengine/OpenViking",
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": 43556,
+   "website": "https://openviking.ai",
+   "docs": "https://docs.openviking.ai",
+   "license": "AGPL-3.0",
+   "language": "Python",
+   "stars": 43560,
    "sources": []
   },
   {
@@ -4931,18 +4931,23 @@
   {
    "name": "Symphony",
    "slug": "symphony",
-   "one_line": "Agent orchestration specification and implementation from OpenAI.",
+   "one_line": "Open specification and Elixir reference implementation for orchestrating coding agents: a tracker-driven system that turns issues into isolated agent runs with retries, from OpenAI.",
    "classes": [
     "control plane"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/openai/symphony",
    "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "docs": "https://github.com/openai/symphony/blob/main/SPEC.md",
+   "license": "Apache-2.0",
+   "language": "Elixir",
+   "stars": 28388,
+   "sources": [
+    {
+     "title": "OpenAI — An open-source spec for Codex orchestration: Symphony",
+     "url": "https://openai.com/index/open-source-codex-orchestration-symphony/"
+    }
+   ]
   },
   {
    "name": "T3 Code",

@@ -256,18 +256,18 @@
   {
    "name": "AgenticOS",
    "slug": "agenticos",
-   "one_line": "Self-hosted platform for AI teammates for companies.",
+   "one_line": "Open-source, self-hosted platform for company AI teammates: governed agents with roles, budgets and approvals, built on Pydantic AI, from vstorm-co.",
    "classes": [
     "bot workspace",
     "control plane"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/vstorm-co/agenticos",
-   "website": null,
-   "docs": null,
+   "website": "https://agenticos.co",
+   "docs": "https://vstorm-co.github.io/agenticos",
    "license": "Apache-2.0",
-   "language": null,
-   "stars": 974,
+   "language": "Python",
+   "stars": 1017,
    "sources": []
   },
   {
@@ -306,13 +306,13 @@
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/agentlas-ai/Agentlas-OS",
    "website": null,
    "docs": null,
    "license": "Apache-2.0",
    "language": null,
-   "stars": 1414,
+   "stars": 1416,
    "sources": []
   },
   {
@@ -861,17 +861,17 @@
   {
    "name": "Beads",
    "slug": "beads",
-   "one_line": "Task tracker for coding agents.",
+   "one_line": "Task and issue tracker for coding agents by Steve Yegge: git-backed issue memory stored in a Dolt database, companion to the Gas Town orchestrator.",
    "classes": [
     "control plane"
    ],
-   "depth": "scan",
-   "github": "https://github.com/steveyegge/beads",
+   "depth": "full",
+   "github": "https://github.com/gastownhall/beads",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
+   "license": "MIT",
+   "language": "Go",
+   "stars": 29590,
    "sources": []
   },
   {
@@ -1728,18 +1728,18 @@
   {
    "name": "Eigent",
    "slug": "eigent",
-   "one_line": "Self-hostable desktop multi-agent workforce platform from CAMEL-AI with browser, document and terminal agents.",
+   "one_line": "Open-source desktop multi-agent workforce application from CAMEL-AI: a coordinator decomposes tasks and distributes them to parallel local worker agents, with browser, document and terminal tools.",
    "classes": [
     "bot workspace",
     "control plane"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/eigent-ai/eigent",
+   "website": "https://eigent.ai",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "stars": 16004,
    "sources": []
   },
   {
@@ -1903,18 +1903,18 @@
   {
    "name": "Gas Town",
    "slug": "gas-town",
-   "one_line": "Orchestration system for coding agents, associated with the Beads task tracker.",
+   "one_line": "Orchestration system for coding agents by Steve Yegge: a Go CLI that runs agent crews (Mayor/Witness/Refinery roles) over tmux sessions with git-worktree persistence, companion to the Beads task tracker.",
    "classes": [
     "control plane",
     "terminal orchestrator"
    ],
-   "depth": "scan",
-   "github": "https://github.com/gastownhall",
+   "depth": "full",
+   "github": "https://github.com/gastownhall/gastown",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
+   "license": "MIT",
+   "language": "Go",
+   "stars": 19081,
    "sources": []
   },
   {

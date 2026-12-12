@@ -384,18 +384,23 @@
   {
    "name": "Agenvoy",
    "slug": "agenvoy",
-   "one_line": "Local Go daemon that runs continuously, builds its own tools and exposes them through MCP.",
+   "one_line": "A local AI agent harness in Go that runs as a 24/7 daemon in a single binary: when no existing script tool fits a request it writes a new tool, tests it in a sandbox (bubblewrap on Linux, sandbox-exec on macOS, network off by default) and saves it to a shared library that is also exposed through a built-in MCP server to clients such as Claude Code, Codex and OpenCode; it has a three-tier memory in SQLite and an embedded vector store, a scheduler, lifecycle hooks, subagents, a TUI, a web dashboard, Telegram and Discord connectors and an OpenAI-compatible REST API, with models from API providers, OAuth subscriptions (Codex, Claude Code, Antigravity, Grok, Copilot) or local Ollama and LM Studio.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/pardnchiu/Agenvoy",
-   "website": null,
+   "website": "https://agenvoy.com/",
    "docs": null,
    "license": "AGPL-3.0",
-   "language": null,
-   "stars": 708,
-   "sources": []
+   "language": "Go",
+   "stars": 718,
+   "sources": [
+    {
+     "title": "How to Build Reliable AI Agent Harnesses (9 Open-Source Repos)",
+     "url": "https://www.youtube.com/watch?v=yzGWYXNn6pY"
+    }
+   ]
   },
   {
    "name": "AgileCoder",
@@ -2229,34 +2234,44 @@
   {
    "name": "herdr-orchestra",
    "slug": "herdr-orchestra",
-   "one_line": "Orchestration component for herdr.",
+   "one_line": "An orchestration kit for Herdr distributed as an npm and pi.dev package: a lead agent writes an orchestration plan of milestones with goals, acceptance criteria, dependencies, a model tier and a time estimate per milestone, the owner approves the plan, and a plain script (the orch autopilot event manager) dispatches each milestone to a coder agent in its own git worktree, runs checks and review routing, and wakes the lead only on finished, question, failed, held or ready events; each milestone lands as one commit on a feature branch, merges to the default branch are refused by the tooling and a pre-push hook, and orch finish opens a single pull request.",
    "classes": [
     "control plane"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "depth": "full",
+   "github": "https://github.com/arunnarangali/herdr-orchestra",
+   "website": "https://herdr-orchestra.vercel.app",
+   "docs": "https://herdr-orchestra.vercel.app",
+   "license": "MIT",
+   "language": "Python",
+   "stars": 5,
+   "sources": [
+    {
+     "title": "Exploring Herdr Plugins: Multi-Agent Orchestration and Workflows",
+     "url": "https://www.youtube.com/watch?v=82S8fmes9T0"
+    }
+   ]
   },
   {
    "name": "herdr-orchestrator",
    "slug": "herdr-orchestrator",
-   "one_line": "Orchestrator component for herdr with a task queue and cross-model review.",
+   "one_line": "A Go control-plane daemon for Herdr that turns labelled GitHub issues into pull requests unattended: for each issue it spawns a coding agent in its own git worktree, then a second agent reviews the pull request against an editable rubric and findings loop back to the implementer; the workflow is a state graph in one YAML file (intake, triage, queued, implementing, pr_open, review, approved, merging, merged, with escalation), an autonomy setting stops after the branch, after the pull request or after merge, and squash-merge happens only when CI is green and the branch is mergeable; agents are Claude Code by default, with Codex CLI and Grok CLI wired through configuration; the herdr-orchestrator name is also used by other projects.",
    "classes": [
     "control plane"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/sean1588/herdr-orchestrator",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "Go",
+   "stars": 9,
+   "sources": [
+    {
+     "title": "How to set up Herdr for multi-agent coding (full guide)",
+     "url": "https://www.youtube.com/watch?v=Shqtk_2Jd3c"
+    }
+   ]
   },
   {
    "classes": [
@@ -2291,17 +2306,17 @@
   {
    "name": "HermitClaw",
    "slug": "hermitclaw",
-   "one_line": "Small Claw-family personal assistant project.",
+   "one_line": "An autonomous generative-agent experiment in Python: a small creature that lives in a folder, continuously picks its own topics, searches the web, writes reports and scripts into its folder and consolidates experience into beliefs through a dreaming cycle, with a FastAPI backend, a React pixel-art web UI and a memory stream with importance scoring and reflection; models come from the OpenAI Responses API, OpenRouter or a custom OpenAI-compatible endpoint.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/brendanhogan/hermitclaw",
    "website": null,
    "docs": null,
    "license": null,
-   "language": null,
-   "stars": null,
+   "language": "Python",
+   "stars": 328,
    "sources": []
   },
   {
@@ -3138,18 +3153,27 @@
   {
    "name": "MicroClaw",
    "slug": "microclaw",
-   "one_line": "Rust assistant for chats, with memory, cron and proactive behaviour.",
+   "one_line": "A self-hosted personal-agent platform in Rust, distributed as an always-on server (chats, web console, API, schedules and proactive turns) plus an embeddable SDK crate with the same agent engine; it provides SQLite or Postgres/pgvector memory, skills in the Agent Skills format, MCP support, manifest plugins, hooks, subagents, cron schedules and ACP hosting of external coding agents such as Claude Code on separate git branches, with chat channels over Telegram, Discord, Slack, a web console and generic webhooks, and models from Anthropic natively or OpenAI-compatible providers including OpenRouter, Ollama, Google and DeepSeek.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/microclaw/microclaw",
-   "website": null,
-   "docs": null,
+   "website": "https://microclaw.org",
+   "docs": "https://microclaw.org/docs",
    "license": "MIT",
-   "language": null,
+   "language": "Rust",
    "stars": 760,
-   "sources": []
+   "sources": [
+    {
+     "title": "THE MICROCLAW REVOLUTION",
+     "url": "https://www.youtube.com/watch?v=9FozZ_JAGiA"
+    },
+    {
+     "title": "OpenClaw vs ZeroClaw vs PicoClaw vs NullClaw vs NanoBot vs TinyClaw vs NanoClaw",
+     "url": "https://www.youtube.com/watch?v=F7Y9X7xajKM"
+    }
+   ]
   },
   {
    "name": "Microsoft Agent 365",
@@ -3186,17 +3210,17 @@
   {
    "name": "MimiClaw",
    "slug": "mimiclaw",
-   "one_line": "Small Claw-family personal assistant project aimed at ESP32 hardware.",
+   "one_line": "A personal AI assistant that runs entirely on an ESP32-S3 microcontroller in C with no Linux or Node.js: a FreeRTOS agent loop on the chip receives messages over Telegram, Feishu or WebSocket, calls remote models from Anthropic, OpenAI or Gemini, runs on-device tools and Lua skills, and keeps memory and session history in the chip's flash across reboots.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/memovai/mimiclaw",
+   "website": "https://mimiclaw.io",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
+   "license": "MIT",
+   "language": "C",
+   "stars": 5852,
    "sources": []
   },
   {
@@ -3594,18 +3618,31 @@
   {
    "name": "oh-my-pi",
    "slug": "oh-my-pi",
-   "one_line": "Pi distribution with multi-agent collaboration.",
+   "one_line": "A fork of the Pi coding agent (distributed as omp) that builds in what Pi leaves to extensions: 31 built-in tools including LSP operations, a DAP debugger, AST editing and search, a browser and desktop control; first-class subagents fanned out into isolated worktrees with schema-validated results and a second-model advisor that reviews each turn; more than 60 model providers with nine model roles, fallback chains and OAuth subscriptions; and an agent-curated memory with selectable local, Hindsight or Mnemopi backends, while reading other tools' project files (AGENTS.md, CLAUDE.md, .claude/, .codex/, opencode.json) natively.",
    "classes": [
     "meta-harness"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/can1357/oh-my-pi",
+   "website": "https://omp.sh",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 41015,
+   "sources": [
+    {
+     "title": "Oh-My-Pi: Is This The Best Agent Harness?!",
+     "url": "https://www.youtube.com/watch?v=jcCPUcS4yzs"
+    },
+    {
+     "title": "Stop Using Claude Code CLI. Use THIS Instead! (Oh-My-Pi)",
+     "url": "https://www.youtube.com/watch?v=8ukl-0tlVgM"
+    },
+    {
+     "title": "Oh My Pi Tutorial: Full Walkthrough, Features Tested",
+     "url": "https://www.youtube.com/watch?v=sYkp0KdgCzQ"
+    }
+   ]
   },
   {
    "name": "Omnigent",
@@ -3958,16 +3995,16 @@
   {
    "name": "OpenPaw",
    "slug": "openpaw",
-   "one_line": "Claw-named personal assistant; two separate small repositories use the name.",
+   "one_line": "A configuration wizard for Claude Code distributed as the npm package pawmode: it installs a set of personal-assistant skills (email, calendar, Spotify, smart home, Slack, GitHub, Obsidian and others), configures CLI tools and authentication, adds a persona and persistent memory, safety hooks, a Telegram bridge, a kanban task dashboard and schedules with cost caps, all running locally through an existing Claude Code subscription; the OpenPaw name is also used by other, separate projects.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/daxaur/openpaw",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
+   "license": "MIT",
+   "language": "TypeScript",
    "stars": 188,
    "sources": []
   },
@@ -4311,50 +4348,63 @@
   {
    "name": "Pi Durable",
    "slug": "pi-durable",
-   "one_line": "Fork line of Pi providing durable, multi-device agents.",
+   "one_line": "A durable agent harness layer for Pi: the official experimental @earendil-works/pi-durable library, shipped inside the Pi monorepo, commits every model reply, tool-call intent and state change to storage (SQLite, JSONL or memory) before execution, so a crashed process resumes from the last checkpoint, with replay-safe tools restarted and interrupted side-effecting calls reported back to the agent; the catalogued disler/durable-pi repository is a separate playground and multi-device agent network built on the library, with a backend per device, a web hub and proactive trigger demos.",
    "classes": [
     "autonomous agent",
     "meta-harness"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/disler/durable-pi",
    "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
+   "docs": "https://earendil.com/posts/pi-durable",
+   "license": "MIT",
+   "language": "TypeScript",
    "stars": 422,
-   "sources": []
+   "sources": [
+    {
+     "title": "Pi Durable: Agents That Survive Crashes — Mario Zechner & Armin Ronacher",
+     "url": "https://www.youtube.com/watch?v=ja_7AF54OtE"
+    },
+    {
+     "title": "Pi Durable EXPLAINED: Build Always-On Agents with Local Models",
+     "url": "https://www.youtube.com/watch?v=ti3vVYwzW4A"
+    },
+    {
+     "title": "Pi Durable PROACTIVE Agents: Jev Triggers My ON-CALL Pi Agent",
+     "url": "https://www.youtube.com/watch?v=DNDYYHsypZg"
+    }
+   ]
   },
   {
    "name": "pi-pocket",
    "slug": "pi-pocket",
-   "one_line": "Mobile web front-end for Pi agents.",
+   "one_line": "A mobile-first web application (PWA) for Pi coding agents, built on Pi Durable: sessions started on a computer can be viewed and steered from a phone, teammates can be invited into the same session, all state lives in one SQLite file so work continues across server restarts, and it provides push notifications, dictation, inline diffs, forking any reply into a git worktree, a built-in browser, versioned artifacts and a local on-device classifier (Pulse Nano) or cloud classification for triage.",
    "classes": [
     "GUI cockpit"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/TannerMidd/pi-pocket",
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
+   "website": "https://tannermidd.github.io/pi-pocket/",
+   "docs": "https://tannermidd.github.io/pi-pocket/",
+   "license": "MIT",
+   "language": "TypeScript",
    "stars": 973,
    "sources": []
   },
   {
    "name": "pickle-bot",
    "slug": "pickle-bot",
-   "one_line": "Small Claw-family bot project.",
+   "one_line": "A lightweight OpenClaw-style personal assistant in Python, installed from PyPI or Docker Compose and designed to run on a Raspberry Pi: multiple agents are defined as AGENT.md files, with web search and reading tools, markdown-file skills, cron jobs, memory across conversations, and access through a CLI, Telegram, Discord and an HTTP API.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/czl9707/pickle-bot",
    "website": null,
    "docs": null,
    "license": null,
-   "language": null,
-   "stars": null,
+   "language": "Python",
+   "stars": 31,
    "sources": []
   },
   {
@@ -5119,18 +5169,23 @@
   {
    "name": "TinyClaw",
    "slug": "tinyclaw",
-   "one_line": "Claw-family tool for team orchestration rather than a personal assistant.",
+   "one_line": "An agent-team orchestrator for one-person companies, originally released as TinyClaw and renamed TinyAGI: specialized agents (coder, writer, reviewer, researcher and others) work in isolated workspaces and communicate through chat rooms and a file-based message queue, with a heartbeat and Discord, WhatsApp and Telegram channels; the agents are CLI tools — Claude Code, Codex and OpenCode.",
    "classes": [
     "control plane"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/TinyAGI/tinyagi",
+   "website": "https://office.tinyagicompany.com/",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 3639,
+   "sources": [
+    {
+     "title": "OpenClaw vs ZeroClaw vs PicoClaw vs NullClaw vs NanoBot vs TinyClaw vs NanoClaw",
+     "url": "https://www.youtube.com/watch?v=F7Y9X7xajKM"
+    }
+   ]
   },
   {
    "name": "tkmd",
@@ -5369,17 +5424,17 @@
   {
    "name": "wq",
    "slug": "wq",
-   "one_line": "Task-queue component for herdr.",
+   "one_line": "A small Python CLI (installed as the PyPI package herdr-workflow) that runs plan, build, review and ship loops for multiple agents in Herdr panes: a planner and a reviewer from different models iterate on a plan file under a hard round cap, content moves between panes by file path, the reviewer ends its file with a machine-readable VERDICT line, exit codes distinguish success, failure and a round cap reached with findings open, and the tool ships a catalogue of 13 documented failure modes of driving coding-agent TUIs unattended, each pinned by a test.",
    "classes": [
     "control plane"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/henrywang/herdr-workflow",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
+   "license": "MIT",
+   "language": "Python",
+   "stars": 0,
    "sources": []
   },
   {
@@ -5401,18 +5456,23 @@
   {
    "name": "zclaw",
    "slug": "zclaw",
-   "one_line": "Small Claw-family personal assistant project.",
+   "one_line": "A personal AI assistant for ESP32 microcontrollers written in C, with the complete firmware (ESP-IDF/FreeRTOS, Wi-Fi, TLS) fitting in an 888 KiB budget: it chats over Telegram or a hosted web relay, runs timezone-aware schedules, keeps persistent memory across reboots, exposes GPIO, DHT and I2C hardware with guardrails, offers selectable personas and supports Anthropic, OpenAI, OpenRouter, Ollama or a custom endpoint, with compile-time rate limits.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "depth": "full",
+   "github": "https://github.com/tnm/zclaw",
+   "website": "https://zclaw.dev",
+   "docs": "https://zclaw.dev",
+   "license": "MIT",
+   "language": "C",
+   "stars": 2247,
+   "sources": [
+    {
+     "title": "We Tested The Smallest \"OpenClaw\" AI Agent in the World (zclaw)",
+     "url": "https://www.youtube.com/watch?v=MCTTe8nZEgc"
+    }
+   ]
   },
   {
    "name": "Zellij",
@@ -5433,17 +5493,17 @@
   {
    "name": "ZeptoClaw",
    "slug": "zeptoclaw",
-   "one_line": "Small Claw-family personal assistant project.",
+   "one_line": "A local-first personal AI assistant infrastructure in Rust, distributed as a single binary of about 6 MB: 18 model providers (OpenAI-compatible, with base-URL override and circuit-breaker failover), 33 built-in tools plus plugins, 10 built-in channels, long-term memory, six per-request sandbox runtimes (Docker, Apple Container, Landlock, Firejail, Bubblewrap, native), prompt-injection detection and chain alerting, a library facade for embedding, and a one-command migration that imports providers, channels and skills from OpenClaw.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
+   "depth": "full",
+   "github": "https://github.com/qhkm/zeptoclaw",
+   "website": "https://zeptoclaw.com/",
+   "docs": "https://zeptoclaw.com/docs",
+   "license": "Apache-2.0",
+   "language": "Rust",
+   "stars": 656,
    "sources": []
   },
   {

@@ -1,0 +1,5452 @@
+{
+ "meta": {
+  "title": "Agent Landscape — a descriptive catalog of AI agent tools",
+  "snapshot": "December 2026",
+  "note": "Star counts are a December 2026 snapshot recorded during the survey and are a popularity indicator only. Entries are descriptive: no scores, rankings or recommendations.",
+  "license": "CC BY 4.0"
+ },
+ "products": [
+  {
+   "name": "9Router",
+   "slug": "9router",
+   "one_line": "An OpenAI-compatible model router that sits between agent clients and multiple model providers, providing a local dashboard and model combinations with ordered fallback, round-robin and multi-model fusion modes.",
+   "classes": [
+    "gateway"
+   ],
+   "depth": "full",
+   "github": "https://github.com/decolua/9Router",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "JavaScript",
+   "stars": 33145,
+   "sources": [
+    {
+     "title": "How to Use Hermes Agent with 100M Free Tokens Using 9Router",
+     "url": "https://www.youtube.com/watch?v=af9v-R0gVXA"
+    },
+    {
+     "title": "Hermes Agent + 9Router: The Ultimate Model Management Guide",
+     "url": "https://www.youtube.com/watch?v=DvAwm_mFJKI"
+    },
+    {
+     "title": "How to Use 9Router: Unlimited and FREE AI for Coding (Full Complete Guide)",
+     "url": "https://www.youtube.com/watch?v=W7GmmwrvgmY"
+    }
+   ]
+  },
+  {
+   "name": "Activepieces",
+   "slug": "activepieces",
+   "one_line": "Workflow automation platform between applications.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "ae",
+   "slug": "ae",
+   "one_line": "Fleet tool for CLI agents in tmux with a watchdog and resume after reboot.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/clemens33/ae",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 6,
+   "sources": []
+  },
+  {
+   "name": "AG2",
+   "slug": "ag2",
+   "one_line": "Code-first framework for building agents, formerly AutoGen.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Agent Deck",
+   "slug": "agent-deck",
+   "one_line": "A terminal session orchestrator written in Go that runs coding-agent CLIs inside tmux sessions and provides a TUI dashboard with status polling, git worktrees, session forking, MCP and skills management, a cost dashboard, a web UI, and a supervisor session type.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "full",
+   "github": "https://github.com/asheshgoplani/agent-deck",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Go",
+   "stars": 1356,
+   "sources": [
+    {
+     "title": "GitHub Trending Today #23: portless, weathr, ZeroClaw, Agent Deck, oat, soundcn, memsearch, Rodney",
+     "url": "https://www.youtube.com/watch?v=wk-ca2MPYWw"
+    },
+    {
+     "title": "Agent Deck review",
+     "url": "https://vibecodinghub.org/blog/agent-deck-review"
+    },
+    {
+     "title": "When coding agents cross the desktop boundary",
+     "url": "https://pkg.so/blog/2026-11-29/agents-cross-the-desktop-boundary/"
+    }
+   ]
+  },
+  {
+   "name": "Agent of Empires",
+   "slug": "agent-of-empires",
+   "one_line": "A session orchestrator written in Rust that wraps tmux sessions, git worktrees and optional containers around coding-agent CLIs, with a TUI, a web dashboard, status detection, a plugin system, an HTTP API and an MCP control server.",
+   "classes": [
+    "terminal orchestrator",
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/agent-of-empires/agent-of-empires",
+   "website": null,
+   "docs": "https://agent-of-empires.com/docs",
+   "license": "MIT",
+   "language": "Rust",
+   "stars": 5290,
+   "sources": [
+    {
+     "title": "Getting Started with Agent-of-Empires (AoE)",
+     "url": "https://www.youtube.com/watch?v=Kk8dX_F-P4E"
+    },
+    {
+     "title": "This Open Source Tool Gives You God Mode for AI Agents (AoE)",
+     "url": "https://www.youtube.com/watch?v=fPz9OB3Bau8"
+    },
+    {
+     "title": "Power User Setup for aoe",
+     "url": "https://www.youtube.com/watch?v=cedz8ly9Nf0"
+    }
+   ]
+  },
+  {
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/agent0ai/agent-zero",
+   "language": "Python",
+   "license": "MIT",
+   "name": "Agent Zero",
+   "one_line": "An open-source general-purpose autonomous agent that runs inside a Docker container with its own Linux desktop, browser, terminal, and code execution, with a web UI, projects, skills, agent profiles, recursive subordinate agents, and scheduled tasks.",
+   "slug": "agent-zero",
+   "sources": [
+    {
+     "title": "Developer's guide to Agent Zero",
+     "url": "https://www.youtube.com/watch?v=KE39P4qBjDk"
+    },
+    {
+     "title": "Complete Agent Zero Tutorial",
+     "url": "https://www.youtube.com/watch?v=jYHStSeTyZU"
+    },
+    {
+     "title": "This 100% private AI Agent can do anything",
+     "url": "https://www.youtube.com/watch?v=SEBWHaX2L5s"
+    }
+   ],
+   "stars": 20055,
+   "website": "https://agent-zero.ai/"
+  },
+  {
+   "name": "agent-manager",
+   "slug": "agent-manager",
+   "one_line": "Manager for agent sessions.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/YoanWai/agent-manager",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "agent-orchestrator",
+   "slug": "agent-orchestrator",
+   "one_line": "Orchestrator for agent sessions.",
+   "classes": [
+    "control plane",
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "agent-swarm",
+   "slug": "agent-swarm",
+   "one_line": "Parallel session workbench for agents.",
+   "classes": [
+    "terminal orchestrator",
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AgentCoder",
+   "slug": "agentcoder",
+   "one_line": "Multi-agent software development component.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "agentic-memory",
+   "slug": "agentic-memory",
+   "one_line": "Memory component for agents, from agentralabs.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AgenticOS",
+   "slug": "agenticos",
+   "one_line": "Self-hosted platform for AI teammates for companies.",
+   "classes": [
+    "bot workspace",
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/vstorm-co/agenticos",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 974,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/Fosowl/agenticSeek",
+   "language": "Python",
+   "license": "GPL-3.0",
+   "name": "AgenticSeek",
+   "one_line": "A local autonomous agent system with a Python harness, a router that selects specialist agents for a query, and a React web UI and CLI front end.",
+   "slug": "agenticseek",
+   "sources": [
+    {
+     "title": "Build & Run Local AI Agents with AgenticSeek – Full Guide + Demo",
+     "url": "https://www.youtube.com/watch?v=Ey4apoDTIco"
+    },
+    {
+     "title": "AgenticSeek: FULLY FREE Manus Alternative with UI!",
+     "url": "https://www.youtube.com/watch?v=mBRdA2qSITA"
+    },
+    {
+     "title": "AgenticSeek - Manus-like AI with Deepseek R1 Agents - Install Locally with Ollama",
+     "url": "https://www.youtube.com/watch?v=ozgb1cPRPpE"
+    }
+   ],
+   "stars": 27719,
+   "website": "http://agenticseek.tech"
+  },
+  {
+   "name": "Agentlas-OS",
+   "slug": "agentlas-os",
+   "one_line": "AI agent operating system with scoped memory and bring-your-own-model support.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/agentlas-ai/Agentlas-OS",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 1414,
+   "sources": []
+  },
+  {
+   "name": "agentmemory",
+   "slug": "agentmemory",
+   "one_line": "MCP server providing agent memory.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/rohitg00/agentmemory",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AgentOps",
+   "slug": "agentops",
+   "one_line": "Agent tracing SDK with session replay / time-travel debugging.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/AgentOps-AI/agentops",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 6002,
+   "sources": []
+  },
+  {
+   "name": "AgentsRoom",
+   "slug": "agentsroom",
+   "one_line": "Team room for agents.",
+   "classes": [
+    "control plane",
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AgentsView",
+   "slug": "agentsview",
+   "one_line": "Local binary that indexes coding-agent session logs into SQLite and serves a web UI with cost dashboards and search.",
+   "classes": [
+    "GUI cockpit",
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/wesm/agentsview",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Go",
+   "stars": 4400,
+   "sources": []
+  },
+  {
+   "name": "Agenvoy",
+   "slug": "agenvoy",
+   "one_line": "Local Go daemon that runs continuously, builds its own tools and exposes them through MCP.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/pardnchiu/Agenvoy",
+   "website": null,
+   "docs": null,
+   "license": "AGPL-3.0",
+   "language": null,
+   "stars": 708,
+   "sources": []
+  },
+  {
+   "name": "AgileCoder",
+   "slug": "agilecoder",
+   "one_line": "Multi-agent software development component.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Agno",
+   "slug": "agno",
+   "one_line": "Agent framework with an AgentOS runtime.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/agno-agi/agno",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "ai-memory",
+   "slug": "ai-memory",
+   "one_line": "Memory component for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AI-SDLC",
+   "slug": "ai-sdlc",
+   "one_line": "Software development lifecycle framework for agents.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AionUi",
+   "slug": "aionui",
+   "one_line": "A cross-platform graphical cowork application that hosts a built-in agent and external CLI agents connected over the Agent Client Protocol, with scheduled tasks and remote access through a web UI and messaging channels.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/iOfficeAI/AionUi",
+   "website": "https://aionui.com",
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "stars": 34800,
+   "sources": [
+    {
+     "title": "AionUi: One Free Desktop for Claude Code, OpenClaw & Hermes Agent",
+     "url": "https://www.youtube.com/watch?v=-DffE5frG-0"
+    },
+    {
+     "title": "Multica vs AionUi for Claude Code, Codex & Hermes",
+     "url": "https://www.youtube.com/watch?v=PyiThMEQoZk"
+    },
+    {
+     "title": "Hermes + Aion UI is Insane (FREE)!",
+     "url": "https://www.youtube.com/watch?v=vWxE6VO9TKo"
+    }
+   ]
+  },
+  {
+   "name": "ALF",
+   "slug": "alf",
+   "one_line": "Small agent project recorded from a single video source.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/alamparelli/alf",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 6,
+   "sources": []
+  },
+  {
+   "name": "Andon",
+   "slug": "andon",
+   "one_line": "Component that filters questions arising during agent runs.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Antfarm",
+   "slug": "antfarm",
+   "one_line": "Add-on that assembles a team of agents in OpenClaw with one command.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/snarktank/antfarm",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Antigravity Orchestra",
+   "slug": "antigravity-orchestra",
+   "one_line": "Orchestration component for Antigravity agents.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AnyModelBot",
+   "slug": "anymodelbot",
+   "one_line": "Desktop bot-team application in which each bot has a persona, default model, workspace and memory, with chat channels including Telegram, Slack and Discord.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/modelflare-ai/AnyModelBot",
+   "website": "https://anymodel.bot",
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 5336,
+   "sources": []
+  },
+  {
+   "name": "AnythingLLM",
+   "slug": "anythingllm",
+   "one_line": "A self-hosted application for chat and retrieval-augmented workspaces over documents, with an agent layer that calls tools such as document search, web browsing, file access and SQL from chat. It connects to external or local model providers and includes scheduled jobs, custom JavaScript skills and MCP client support.",
+   "classes": [
+    "other"
+   ],
+   "depth": "full",
+   "github": "https://github.com/Mintplex-Labs/anything-llm",
+   "website": "https://anythingllm.com",
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 69114,
+   "sources": []
+  },
+  {
+   "name": "APM",
+   "slug": "apm",
+   "one_line": "Development process component for agent projects.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "bot workspace",
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/sarthakguptadev/AppuBot",
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "name": "AppuBot",
+   "one_line": "A desktop application (Electron) that presents a team of named bots, each with its own job, model, memory notes, and chats, hosting external agent CLIs via the Agent Client Protocol (ACP) and providing computer-use tools on the user's computer.",
+   "slug": "appubot",
+   "sources": [
+    {
+     "title": "AppuBot Review: FREE Open-Source Alternative to OpenBot - Superbash",
+     "url": "https://www.youtube.com/watch?v=__D-N7kTKGo"
+    },
+    {
+     "title": "AppuBot Explained: What It Is, Who It's For and How It Compares With OpenBot - AI Tools Daily",
+     "url": "https://www.youtube.com/watch?v=HVkKw0jHe8w"
+    },
+    {
+     "title": "AppuBot: Free Desktop AI, But What's the Catch? - Secret",
+     "url": "https://www.youtube.com/watch?v=Yu_EWIxMJrk"
+    }
+   ],
+   "stars": 110,
+   "website": "https://appubot.com"
+  },
+  {
+   "name": "Archon",
+   "slug": "archon",
+   "one_line": "Workflow / control framework for agent development.",
+   "classes": [
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/coleam00/Archon",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Arize Phoenix",
+   "slug": "arize-phoenix",
+   "one_line": "Open-source, self-hostable observability and evaluation tool for LLM applications, based on OpenTelemetry/OpenInference.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/Arize-ai/phoenix",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 12627,
+   "sources": []
+  },
+  {
+   "classes": [
+    "bot workspace",
+    "gateway"
+   ],
+   "depth": "full",
+   "docs": "https://docs.astrbot.app",
+   "github": "https://github.com/AstrBotDevs/AstrBot",
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "name": "AstrBot",
+   "one_line": "Open-source all-in-one agent chatbot platform written in Python that serves bots across multiple instant-messaging platforms, with LLM provider abstraction, plugins, knowledge bases, personas, a built-in agent runner and a WebUI.",
+   "slug": "astrbot",
+   "sources": [],
+   "stars": 48302,
+   "website": null
+  },
+  {
+   "name": "Atomic Agent",
+   "slug": "atomic-agent",
+   "one_line": "Desktop and terminal agent with Telegram/Discord channels, a local llama.cpp model by default and SQLite memory.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": "https://atomicagent.io",
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AutoGPT",
+   "slug": "autogpt",
+   "one_line": "Code-first autonomous agent platform/framework.",
+   "classes": [
+    "autonomous agent",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Autopilot (nick-vels)",
+   "slug": "autopilot-nick-vels",
+   "one_line": "Skills-based autopilot framework for coding agents.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "autopilot (strzhao)",
+   "slug": "autopilot-strzhao",
+   "one_line": "Autopilot component for agent development.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "autopilot-ai",
+   "slug": "autopilot-ai",
+   "one_line": "Autopilot component for agent development.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AWS Bedrock AgentCore",
+   "slug": "aws-bedrock-agentcore",
+   "one_line": "AWS platform for agents with a policy gateway, agent identity and replay of decision history.",
+   "classes": [
+    "control plane",
+    "gateway"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "AWS Kiro",
+   "slug": "aws-kiro",
+   "one_line": "Vendor software agent service from AWS.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Backmux",
+   "slug": "backmux",
+   "one_line": "Terminal multiplexer built for agents as well as people.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/RchGrav/backmux",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 0,
+   "sources": []
+  },
+  {
+   "name": "basic-memory",
+   "slug": "basic-memory",
+   "one_line": "Markdown memory served through MCP.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/basicmachines-co/basic-memory",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "bb",
+   "slug": "bb",
+   "one_line": "An agentic IDE consisting of a desktop app, web app, CLI and HTTP API backed by one local server, which orchestrates coding-agent CLI providers that are already installed and authenticated on the user's machine through a plugin system. It provides no model of its own.",
+   "classes": [
+    "GUI cockpit",
+    "meta-harness"
+   ],
+   "depth": "full",
+   "github": "https://github.com/get-bb/bb",
+   "website": "https://getbb.app/",
+   "docs": "https://getbb.app/guides/",
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 6432,
+   "sources": [
+    {
+     "title": "I quit the Codex app for bb, then built these plugins",
+     "url": "https://www.youtube.com/watch?v=BJ5bhIc4bfM"
+    },
+    {
+     "title": "Why I run Claude Code inside bb",
+     "url": "https://www.youtube.com/watch?v=U7H37aDU0Pc"
+    },
+    {
+     "title": "bb Tutorial: Run Coding Agents in Threads, Worktrees and Diffs, Step by Step (Free Local Model)",
+     "url": "https://www.youtube.com/watch?v=SOBlZuutxu4"
+    }
+   ]
+  },
+  {
+   "name": "Beads",
+   "slug": "beads",
+   "one_line": "Task tracker for coding agents.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/steveyegge/beads",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "bmad-loop",
+   "slug": "bmad-loop",
+   "one_line": "Runner that executes BMAD stories with tests and model review.",
+   "classes": [
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "BMAD-METHOD",
+   "slug": "bmad-method",
+   "one_line": "Software development framework for agent-driven projects, with the bmad-loop runner.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Braintrust",
+   "slug": "braintrust",
+   "one_line": "Evaluation platform with CI/CD evaluation gating.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Browser Use",
+   "slug": "browser-use",
+   "one_line": "Library for browser agents.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Buzz",
+   "slug": "buzz",
+   "one_line": "Self-hostable workspace from Block in which people and agents are participants in shared channels, with events recorded on a Nostr relay.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/block/buzz",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "Rust",
+   "stars": 18000,
+   "sources": []
+  },
+  {
+   "name": "Cadet",
+   "slug": "cadet",
+   "one_line": "Fork recorded as the heir to the Vellum platform.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Canon",
+   "slug": "canon",
+   "one_line": "Development framework for coding agents.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Casama",
+   "slug": "casama",
+   "one_line": "Agent product whose core engine is distributed as signed images rather than in its repository.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/casama-ai/casama",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 8,
+   "sources": []
+  },
+  {
+   "name": "CashClaw",
+   "slug": "cashclaw",
+   "one_line": "Autonomous agent that takes paid work, in the OpenClaw ecosystem.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/moltlaunch/cashclaw",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "CCPM",
+   "slug": "ccpm",
+   "one_line": "Project management for coding agents through GitHub issues.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/automazeio/ccpm",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "ccusage",
+   "slug": "ccusage",
+   "one_line": "Local tool that reads coding CLI session logs and reports token and cost usage by day, session and model.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/ccusage/ccusage",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 19844,
+   "sources": []
+  },
+  {
+   "name": "ChatDev",
+   "slug": "chatdev",
+   "one_line": "Multi-agent software development framework.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "ChatGPT agent mode",
+   "slug": "chatgpt-agent-mode",
+   "one_line": "Closed agent mode in ChatGPT.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Cherry Studio",
+   "slug": "cherry-studio",
+   "one_line": "Chat client application.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Chroma",
+   "slug": "chroma",
+   "one_line": "Vector database used as agent infrastructure.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Clam",
+   "slug": "clam",
+   "one_line": "Hosted agent product.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Claude Code",
+   "slug": "claude-code",
+   "one_line": "Terminal coding agent from Anthropic.",
+   "classes": [
+    "autonomous agent",
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Claude Cowork",
+   "slug": "claude-cowork",
+   "one_line": "Closed agent product from Anthropic.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Claude Squad",
+   "slug": "claude-squad",
+   "one_line": "A terminal session multiplexer written in Go that launches coding-agent CLIs inside tmux sessions, with one git worktree per session and a TUI listing sessions with preview and diff views.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "full",
+   "github": "https://github.com/smtg-ai/claude-squad",
+   "website": null,
+   "docs": "https://smtg-ai.github.io/claude-squad",
+   "license": "AGPL-3.0",
+   "language": "Go",
+   "stars": 8924,
+   "sources": [
+    {
+     "title": "Claude SQUAD: This Opensource Multi AGENTIC AI Coder is PRETTY COOL!",
+     "url": "https://www.youtube.com/watch?v=DnZ-_A2_dGE"
+    },
+    {
+     "title": "Claude Squad: Code 10x FASTER With This AI Powered Tool?",
+     "url": "https://www.youtube.com/watch?v=vygKnE5M6as"
+    },
+    {
+     "title": "The Power of Isolation: How Claude Squad Uses Git Worktrees for Conflict-Free AI Coding",
+     "url": "https://www.youtube.com/watch?v=91og0OpIQKM"
+    }
+   ]
+  },
+  {
+   "name": "claude-task-master",
+   "slug": "claude-task-master",
+   "one_line": "Task manager for coding agents.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "claude-view",
+   "slug": "claude-view",
+   "one_line": "Live mission-control UI for Claude Code sessions, with per-session cost and sub-agent trees.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/tombelieber/claude-view",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Claudexor",
+   "slug": "claudexor",
+   "one_line": "A local-first control plane that registers multiple coding-agent harnesses and subscription accounts, routes turns between them, rotates accounts on quota limits, and applies cross-model review and deterministic gates.",
+   "classes": [
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "full",
+   "github": "https://github.com/razzant/claudexor",
+   "website": "https://claudexor.ai",
+   "docs": null,
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 535,
+   "sources": [
+    {
+     "title": "claudexor tested: Multi-harness control plane for Claude Code. 3 failures, none needed a human",
+     "url": "https://www.youtube.com/watch?v=pdCpV3c8DE4"
+    }
+   ]
+  },
+  {
+   "name": "ClawIDE",
+   "slug": "clawide",
+   "one_line": "Claw-family IDE project recorded with zero-star repositories.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "clawsec",
+   "slug": "clawsec",
+   "one_line": "Security scanner for OpenClaw setups.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/prompt-security/clawsec",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "cmux",
+   "slug": "cmux",
+   "one_line": "Terminal application for macOS based on Ghostty.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "code-review (human0)",
+   "slug": "code-review-human0",
+   "one_line": "Code-review component for agent projects.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Coder",
+   "slug": "coder",
+   "one_line": "Platform for development environments.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": "https://coder.com",
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Codex",
+   "slug": "codex",
+   "one_line": "Coding agent from OpenAI, available as a CLI and cloud service.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "bot workspace",
+    "control plane"
+   ],
+   "depth": "full",
+   "docs": "https://codync.dev/docs",
+   "github": "https://github.com/leepokai/Codync",
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "name": "Codync",
+   "one_line": "A host application that turns coding agents installed on a user's machine into persistent named bots accessible from phone, desktop, and terminal clients, with group chats, approval cards, per-bot memory, routines, and workflows, communicating with agents via the Agent Client Protocol (ACP).",
+   "slug": "codync",
+   "sources": [
+    {
+     "title": "Codync tested: The open-source Grok Bot alternative - Argusic",
+     "url": "https://www.youtube.com/watch?v=G5_e3XQyhZk"
+    },
+    {
+     "title": "Codync GitHub Overview: Local AI Coding Agents with Encrypted Remote Control - Alex Hitt",
+     "url": "https://www.youtube.com/watch?v=pDN4X69WVEk"
+    },
+    {
+     "title": "Top 3 contenders for grok bot alternative! - Gerome Inocencio",
+     "url": "https://www.youtube.com/watch?v=00Jwead2AKs"
+    }
+   ],
+   "stars": 2617,
+   "website": "https://codync.dev"
+  },
+  {
+   "name": "CogineBot",
+   "slug": "coginebot",
+   "one_line": "Fork of Rakazo providing persistent bots, group chat, files and a computer workspace.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/cogine-ai/CogineBot",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 11,
+   "sources": []
+  },
+  {
+   "name": "Cognee",
+   "slug": "cognee",
+   "one_line": "Memory and knowledge engine for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/topoteretes/cognee",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Commonly",
+   "slug": "commonly",
+   "one_line": "Team software-as-a-service product named in the catalog.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Conductor",
+   "slug": "conductor",
+   "one_line": "Application for running parallel agents, named as an alternative to T3 Code.",
+   "classes": [
+    "GUI cockpit",
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "contextforge-mcp",
+   "slug": "contextforge-mcp",
+   "one_line": "MCP memory / context component for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Coral",
+   "slug": "coral",
+   "one_line": "Dashboard / corral for parallel agent sessions, also recorded as agent-corral.",
+   "classes": [
+    "GUI cockpit",
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/subgentic/coral",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "bot workspace"
+   ],
+   "depth": "full",
+   "docs": "https://docs.cowagent.ai",
+   "github": "https://github.com/zhayujie/CowAgent",
+   "language": "Python",
+   "license": "MIT",
+   "name": "CowAgent",
+   "one_line": "Open-source personal AI assistant and agent harness written in Python, originally released as a ChatGPT-to-WeChat bridge, with its own agent core providing planning, tools, memory, skills, multi-agent teams and connectors to multiple messaging channels.",
+   "slug": "cowagent",
+   "sources": [
+    {
+     "title": "redreamality — CowAgent, QwenPaw, ZeroClaw and Nanobot hands-on comparison",
+     "url": "https://redreamality.com/blog/cowagent-qwenpaw-zeroclaw-nanobot-wechat-feishu-deploy-cost/"
+    },
+    {
+     "title": "mrkeyoor — CowAgent review",
+     "url": "https://mrkeyoor.com/repos/cowagent/"
+    },
+    {
+     "title": "explainx.ai — CowAgent open-source agent harness guide",
+     "url": "https://explainx.ai/blog/cowagent-open-source-agent-harness-47k-stars-memory-skills-channels-guide-2026"
+    }
+   ],
+   "stars": 48313,
+   "website": "https://cowagent.ai"
+  },
+  {
+   "name": "CrewAI",
+   "slug": "crewai",
+   "one_line": "Code-first library/framework for building multi-agent systems.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/crewaiinc/crewai",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "CrewForm",
+   "slug": "crewform",
+   "one_line": "Agent team platform.",
+   "classes": [
+    "control plane",
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Cue by Manus",
+   "slug": "cue-by-manus",
+   "one_line": "Closed vendor bot product.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Cursor",
+   "slug": "cursor",
+   "one_line": "AI code editor with background agents.",
+   "classes": [
+    "GUI cockpit",
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Datadog Agent Observability",
+   "slug": "datadog-agent-observability",
+   "one_line": "Commercial agent observability product from Datadog.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "deepeval",
+   "slug": "deepeval",
+   "one_line": "Evaluation harness for LLM outputs using golden datasets.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "dev-loop",
+   "slug": "dev-loop",
+   "one_line": "Claude Code plugin implementing a multi-agent development loop with independent code review.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Devin",
+   "slug": "devin",
+   "one_line": "Closed vendor software agent service.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Dify",
+   "slug": "dify",
+   "one_line": "Workflow and application automation platform for AI applications.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Dot",
+   "slug": "dot",
+   "one_line": "Closed consumer application with no self-host path recorded in the scan.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "dot-agent-deck",
+   "slug": "dot-agent-deck",
+   "one_line": "A control plane and supervision dashboard written in Rust in which a background daemon owns coding-agent processes over PTY, with a TUI, an optional desktop app, cron schedules, role-based orchestration, and remote hosts over SSH.",
+   "classes": [
+    "terminal orchestrator",
+    "control plane"
+   ],
+   "depth": "full",
+   "github": "https://github.com/vfarcic/dot-agent-deck",
+   "website": "https://agent-deck.devopstoolkit.ai/",
+   "docs": "https://agent-deck.devopstoolkit.ai/",
+   "license": "MIT",
+   "language": "Rust",
+   "stars": 141,
+   "sources": [
+    {
+     "title": "I Built a Tool to Manage Multiple AI Agents at Once",
+     "url": "https://www.youtube.com/watch?v=dNmaFkOVIa8"
+    },
+    {
+     "title": "Why One AI Agent Is Never Enough",
+     "url": "https://www.youtube.com/watch?v=ZIWWDDu02Ik"
+    },
+    {
+     "title": "How I Manage 45 AI Agents Across 3 Machines",
+     "url": "https://www.youtube.com/watch?v=aTB4Iou5YfU"
+    }
+   ]
+  },
+  {
+   "name": "DuskBot",
+   "slug": "duskbot",
+   "one_line": "Bot workspace alternative running on the user's own models/subscriptions.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/DuskBotAI/duskbot",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 760,
+   "sources": []
+  },
+  {
+   "name": "EchoBird",
+   "slug": "echobird",
+   "one_line": "Tooling for deploying local models.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Eigent",
+   "slug": "eigent",
+   "one_line": "Self-hostable desktop multi-agent workforce platform from CAMEL-AI with browser, document and terminal agents.",
+   "classes": [
+    "bot workspace",
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "elizaOS",
+   "slug": "elizaos",
+   "one_line": "An open-source TypeScript framework for autonomous agents built around character files that define an agent's identity, with a plugin system for actions, providers, evaluators and services, persistent memory, and connectors to multiple chat and social platforms.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/elizaOS/eliza",
+   "website": "https://elizaresearch.ai/",
+   "docs": "https://eliza.how/",
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 19978,
+   "sources": []
+  },
+  {
+   "name": "Emdash Classic",
+   "slug": "emdash-classic",
+   "one_line": "An open-source desktop agentic development environment that runs external coding-agent CLIs in parallel git worktrees, with task intake, terminals, diff review, pull requests and CI checks in one window.",
+   "classes": [
+    "GUI cockpit",
+    "terminal orchestrator"
+   ],
+   "depth": "full",
+   "github": "https://github.com/generalaction/emdash",
+   "website": "https://emdash.com/classic",
+   "docs": "https://emdash.com/docs",
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 6370,
+   "sources": [
+    {
+     "title": "Agents Keeper vs Emdash",
+     "url": "https://agentskeeper.com/vs/emdash"
+    },
+    {
+     "title": "Paradev comparison - Superset vs Emdash",
+     "url": "https://paradev.com/compare/superset-vs-emdash"
+    },
+    {
+     "title": "Emdash alternatives and measurements - runpane.com",
+     "url": "https://runpane.com/alternatives/emdash"
+    }
+   ]
+  },
+  {
+   "name": "Enjoy",
+   "slug": "enjoy",
+   "one_line": "Product that runs agents from multiple labs through usage limits.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": "https://enjoy.dev",
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Errand",
+   "slug": "errand",
+   "one_line": "Persistent teammates with their own cloud computers.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/runta-dev/errand",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 146,
+   "sources": []
+  },
+  {
+   "name": "Factory",
+   "slug": "factory",
+   "one_line": "Closed vendor software agent service.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "FastAgent",
+   "slug": "fastagent",
+   "one_line": "MCP-centred agent framework.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Fay",
+   "slug": "fay",
+   "one_line": "Digital-human project.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Fusion",
+   "slug": "fusion",
+   "one_line": "Control plane for agent teams.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/Runfusion/Fusion",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Garak",
+   "slug": "garak",
+   "one_line": "Red-team / vulnerability scanner for LLM applications.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Gas Town",
+   "slug": "gas-town",
+   "one_line": "Orchestration system for coding agents, associated with the Beads task tracker.",
+   "classes": [
+    "control plane",
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/gastownhall",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "gawkbot",
+   "slug": "gawkbot",
+   "one_line": "Bot workspace in which agents on the user's machine are managed by a chief-of-staff bot.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/najmuzzaman-mohammad/gawkbot",
+   "website": "https://gawk.bot",
+   "docs": null,
+   "license": "Sustainable Use License",
+   "language": null,
+   "stars": 1600,
+   "sources": []
+  },
+  {
+   "name": "gentle-shell",
+   "slug": "gentle-shell",
+   "one_line": "Shell component associated with gentle-pi for agent projects.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "GitHub Agent HQ",
+   "slug": "github-agent-hq",
+   "one_line": "Multi-vendor agent surface inside GitHub.",
+   "classes": [
+    "control plane",
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "GitHub Spec Kit",
+   "slug": "github-spec-kit",
+   "one_line": "Specification toolkit for agent-driven development from GitHub.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "go-bot",
+   "slug": "go-bot",
+   "one_line": "Go harness and self-hosted personal agent with long-term memory and Spaces dashboards/tools.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/xyc999-ai/go-bot",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Go",
+   "stars": 1176,
+   "sources": []
+  },
+  {
+   "name": "Google ADK",
+   "slug": "google-adk",
+   "one_line": "Agent Development Kit from Google.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "docs": "https://goose-docs.ai/docs/",
+   "github": "https://github.com/aaif-goose/goose",
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "name": "Goose",
+   "one_line": "An open-source general-purpose AI agent for coding, research, writing, data analysis, and automation, distributed as a CLI binary and a desktop app, with tools provided through MCP extensions and reusable YAML recipes that can be run on a schedule.",
+   "slug": "goose",
+   "sources": [
+    {
+     "title": "Block CTO Dhanji Prasanna: Building the AI-First Enterprise with Goose, their Open Source Agent",
+     "url": "https://www.youtube.com/watch?v=64J2lHxP0ok"
+    },
+    {
+     "title": "Meet Goose, an Open Source AI Agent",
+     "url": "https://www.youtube.com/watch?v=fYhBbo900HA"
+    },
+    {
+     "title": "How Block's custom AI agent supercharges every team, from sales to data to engineering",
+     "url": "https://www.youtube.com/watch?v=TZPWzsk-cWc"
+    }
+   ],
+   "stars": 57313,
+   "website": "https://goose-docs.ai/"
+  },
+  {
+   "name": "GPT Pilot",
+   "slug": "gpt-pilot",
+   "one_line": "Agent software development tool, also known as Pythagora.",
+   "classes": [
+    "autonomous agent",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "gptme",
+   "slug": "gptme",
+   "one_line": "A personal AI agent written in Python that runs in a terminal, with shell, code-editing, browser, vision, subagent and MCP tools, accessible via CLI, a text UI, a REST server and a web UI.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/gptme/gptme",
+   "website": "https://gptme.org",
+   "docs": null,
+   "license": "MIT",
+   "language": "Python",
+   "stars": 4509,
+   "sources": []
+  },
+  {
+   "name": "Graphiti",
+   "slug": "graphiti",
+   "one_line": "Temporal knowledge graph used as agent memory, from Zep.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/getzep/graphiti",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Grok Bot",
+   "slug": "grok-bot",
+   "one_line": "Closed bot workspace product from xAI in which bots run on vendor cloud machines.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "GSD Core",
+   "slug": "gsd-core",
+   "one_line": "Development framework for coding agents.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "harness2",
+   "slug": "harness2",
+   "one_line": "Prompt optimiser evaluated on benchmarks, from Google Research.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/google-research/harness2",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Helicone",
+   "slug": "helicone",
+   "one_line": "LLM gateway logging tool, recorded as in maintenance mode from March 2026.",
+   "classes": [
+    "gateway"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Herdr",
+   "slug": "herdr",
+   "one_line": "A terminal workspace and desktop app for running multiple CLI coding agents in parallel panes and spaces, extended through plain-file layouts and themes, JavaScript mods and command-based plugins defined in TOML manifests.",
+   "classes": [
+    "terminal orchestrator",
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/herdrdev/herdr",
+   "website": "https://herdr.dev",
+   "docs": "https://herdr.dev/docs",
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 54246,
+   "sources": [
+    {
+     "title": "Exploring Herdr App Layouts (And Making Our Own)",
+     "url": "https://www.youtube.com/watch?v=qbTAJNkmex8"
+    },
+    {
+     "title": "5 JAW-DROPPING Herdr Plugins!!!",
+     "url": "https://www.youtube.com/watch?v=29KAoidwCUA"
+    },
+    {
+     "title": "I LOVE the herdr desktop app",
+     "url": "https://www.youtube.com/watch?v=bBsNFZ1-HUs"
+    }
+   ]
+  },
+  {
+   "name": "herdr-orchestra",
+   "slug": "herdr-orchestra",
+   "one_line": "Orchestration component for herdr.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "herdr-orchestrator",
+   "slug": "herdr-orchestrator",
+   "one_line": "Orchestrator component for herdr with a task queue and cross-model review.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "gateway"
+   ],
+   "depth": "full",
+   "docs": "https://hermes-agent.nousresearch.com/docs/",
+   "github": "https://github.com/NousResearch/hermes-agent",
+   "language": "Python",
+   "license": "MIT",
+   "name": "Hermes Agent",
+   "one_line": "An open-source autonomous AI agent harness with a personal-assistant layer: it runs its own agent loop with markdown-file memory, self-generated skills, subagents, scheduled jobs, and a multi-platform messaging gateway, and is controlled via CLI, desktop app, or chat platforms.",
+   "slug": "hermes-agent",
+   "sources": [
+    {
+     "title": "Hermes Agent Tutorial: Free VPS Setup + Telegram (Full Guide)",
+     "url": "https://www.youtube.com/watch?v=8BcyX0ruM3U"
+    },
+    {
+     "title": "The Complete Hermes Agent Guide That Gets You Ahead Of 99% Of People",
+     "url": "https://www.youtube.com/watch?v=fXHdRKK6DOg"
+    },
+    {
+     "title": "Hermes Agent + Ollama + Telegram - Local Easy Setup Guide",
+     "url": "https://www.youtube.com/watch?v=j5QE59nZ1kY"
+    }
+   ],
+   "stars": 270667,
+   "website": "https://hermes-agent.nousresearch.com/"
+  },
+  {
+   "name": "HermitClaw",
+   "slug": "hermitclaw",
+   "one_line": "Small Claw-family personal assistant project.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Hermuse",
+   "slug": "hermuse",
+   "one_line": "A set of Bash and Node.js installation and operations scripts and guides that deploy and supervise a stack consisting of Hermes Agent, the 9Router model router, a Telegram gateway and a Cloudflare tunnel, with cron-based watchdogs.",
+   "classes": [
+    "other"
+   ],
+   "depth": "full",
+   "github": "https://github.com/imkofty/Hermuse",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 180,
+   "sources": []
+  },
+  {
+   "name": "Hindsight",
+   "slug": "hindsight",
+   "one_line": "Memory backend for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/vectorize-io/hindsight",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "HippoRAG",
+   "slug": "hipporag",
+   "one_line": "Memory / retrieval prototype for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/OSU-NLP-Group/HippoRAG",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Hyperagent",
+   "slug": "hyperagent",
+   "one_line": "Hosted agent product from Airtable.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "IAI personal memory engine",
+   "slug": "iai-personal-memory-engine",
+   "one_line": "Personal memory engine component, from CodeAbra.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Instinct",
+   "slug": "instinct",
+   "one_line": "Closed vendor bot workspace product.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "gateway"
+   ],
+   "depth": "full",
+   "docs": "https://docs.ironclaw.com",
+   "github": "https://github.com/nearai/ironclaw",
+   "language": "Rust",
+   "license": "MIT OR Apache-2.0",
+   "name": "IronClaw",
+   "one_line": "A personal always-on assistant written in Rust and distributed as a single binary, in which untrusted tools run as WebAssembly components under capability manifests and secrets are injected by the host at the HTTP request boundary rather than passed to the model or tools.",
+   "slug": "ironclaw",
+   "sources": [
+    {
+     "title": "IronClaw GitHub Explained: How Wasmtime and Host Boundaries Control Agent Tools — Alex Hitt",
+     "url": "https://www.youtube.com/watch?v=SsKwkDuW3ic"
+    },
+    {
+     "title": "IronClaw: Can You Trust an OpenClaw Fork? — Deep Dive — Fahd Mirza",
+     "url": "https://www.youtube.com/watch?v=PuIyTwrVCTw"
+    },
+    {
+     "title": "IronClaw Explained: Is It Right for You? (Fit Check) — Tech On Cue",
+     "url": "https://www.youtube.com/watch?v=Wf7Y4mPWrLQ"
+    }
+   ],
+   "stars": 12724,
+   "website": "https://www.ironclaw.com"
+  },
+  {
+   "name": "Jules",
+   "slug": "jules",
+   "one_line": "Asynchronous background coding agent from Google that works on cloud VMs via GitHub labels.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "kandev",
+   "slug": "kandev",
+   "one_line": "Parallel session workbench for agents.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Kestra",
+   "slug": "kestra",
+   "one_line": "Workflow orchestration platform.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Khoj",
+   "slug": "khoj",
+   "one_line": "Second-brain assistant with scheduled automations.",
+   "classes": [
+    "autonomous agent",
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/khoj-ai/khoj",
+   "website": null,
+   "docs": null,
+   "license": "AGPL-3.0",
+   "language": null,
+   "stars": 38417,
+   "sources": []
+  },
+  {
+   "name": "KiloClaw",
+   "slug": "kiloclaw",
+   "one_line": "Claw-family project recorded only through zero-star forks in the scan.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Knolli",
+   "slug": "knolli",
+   "one_line": "Hosted agent product named in a listicle, with no repository recorded.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "control plane",
+    "bot workspace"
+   ],
+   "depth": "full",
+   "docs": "https://kortix.com/docs/guide",
+   "github": "https://github.com/kortix-ai/CompanyOS",
+   "language": "TypeScript",
+   "license": "Elastic-2.0",
+   "name": "Kortix CompanyOS",
+   "one_line": "A platform that defines agents, skills, memory and connectors as files in a git repository, with agent sessions running on separate cloud computers and results submitted through change requests.",
+   "slug": "kortix-companyos",
+   "sources": [
+    {
+     "title": "Suna Deep Dive — The First Open Source Generalized Agent",
+     "url": "https://www.youtube.com/watch?v=q0TKia5JPzo"
+    },
+    {
+     "title": "Suna: The FREE Open Source Alternative to Manus AI",
+     "url": "https://www.youtube.com/watch?v=aqF8ItxLCRA"
+    },
+    {
+     "title": "Introducing Kortix Suna",
+     "url": "https://www.youtube.com/watch?v=Jnxq0osSg2c"
+    }
+   ],
+   "stars": 20860,
+   "website": "https://kortix.com"
+  },
+  {
+   "name": "Kraft",
+   "slug": "kraft",
+   "one_line": "Development framework with YAML daily spend caps.",
+   "classes": [
+    "meta-harness",
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Kwant",
+   "slug": "kwant",
+   "one_line": "Team of bots in a single self-hosted binary with handoffs and approvals.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/alexsergivan/kwant",
+   "website": null,
+   "docs": null,
+   "license": "AGPL-3.0",
+   "language": null,
+   "stars": 707,
+   "sources": []
+  },
+  {
+   "name": "Laminar",
+   "slug": "laminar",
+   "one_line": "Open-source tracing platform with automatic checks on traces.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/lmnr-ai/lmnr",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": "Rust",
+   "stars": 3570,
+   "sources": []
+  },
+  {
+   "name": "LangBot",
+   "slug": "langbot",
+   "one_line": "Instant-messaging bot platform connecting LLMs, agents and workflows to chat channels, with plugins, a knowledge base and an MCP endpoint.",
+   "classes": [
+    "gateway"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/langbot-app/LangBot",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 22943,
+   "sources": []
+  },
+  {
+   "name": "Langfuse",
+   "slug": "langfuse",
+   "one_line": "Open-source observability platform for LLM applications with tracing, evaluations and prompt management.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/langfuse/langfuse",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 38510,
+   "sources": []
+  },
+  {
+   "name": "LangGraph",
+   "slug": "langgraph",
+   "one_line": "Library for building stateful agent graphs.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "LangSmith",
+   "slug": "langsmith",
+   "one_line": "Observability and evaluation platform from LangChain.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Leon",
+   "slug": "leon",
+   "one_line": "Open-source voice assistant.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/leon-ai/leon",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 17774,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "memory component"
+   ],
+   "depth": "full",
+   "docs": "https://docs.letta.com",
+   "github": "https://github.com/letta-ai/letta-code",
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "name": "Letta Code",
+   "one_line": "Stateful agent harness written in TypeScript, originating from the MemGPT research project, in which agent memory is a git repository of Markdown files that the agent reads and edits, with CLI, desktop and messaging-channel interfaces, subagents and scheduled tasks.",
+   "slug": "letta-code",
+   "sources": [],
+   "stars": 4003,
+   "website": null
+  },
+  {
+   "name": "LibreFang",
+   "slug": "librefang",
+   "one_line": "Self-hosted agent written in Rust.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Rust",
+   "stars": 359,
+   "sources": []
+  },
+  {
+   "name": "Lindy",
+   "slug": "lindy",
+   "one_line": "Hosted agent product.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Linger",
+   "slug": "linger",
+   "one_line": "An open-source personal agent designed to run on the user's own computer, with a local-model inference engine, a memory wiki, a proactive assistant persona, multi-agent rooms, and desktop and browser control.",
+   "classes": [
+    "autonomous agent",
+    "bot workspace"
+   ],
+   "depth": "full",
+   "github": "https://github.com/simplexai-labs/linger",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": "TypeScript",
+   "stars": 6584,
+   "sources": []
+  },
+  {
+   "name": "linklore-mcp",
+   "slug": "linklore-mcp",
+   "one_line": "MCP memory component for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "LobeHub",
+   "slug": "lobehub",
+   "one_line": "Chat client and agent marketplace application.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "LobsterAI",
+   "slug": "lobsterai",
+   "one_line": "Desktop agent with GUI, VM sandbox and DingTalk/Feishu integrations, from NetEase Youdao.",
+   "classes": [
+    "autonomous agent",
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Loki",
+   "slug": "loki",
+   "one_line": "Small agent project recorded from a single discussion video.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/october-dev/loki",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 3,
+   "sources": []
+  },
+  {
+   "name": "LoopTroop",
+   "slug": "looptroop",
+   "one_line": "Loop-based agent development tool.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Lorca",
+   "slug": "lorca",
+   "one_line": "Messaging application for one person with agents and end-to-end encryption.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/egoist/lorca",
+   "website": null,
+   "docs": null,
+   "license": "GPL-3.0",
+   "language": null,
+   "stars": 394,
+   "sources": []
+  },
+  {
+   "name": "Maestro",
+   "slug": "maestro",
+   "one_line": "Parallel session workbench for agents.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Magentic-UI",
+   "slug": "magentic-ui",
+   "one_line": "Agent user interface from Microsoft, in the AutoGen family.",
+   "classes": [
+    "GUI cockpit",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Manus",
+   "slug": "manus",
+   "one_line": "Closed general agent product.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Mastra",
+   "slug": "mastra",
+   "one_line": "Code-first TypeScript framework for building agents.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "bot workspace",
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "full",
+   "docs": "https://docs.openmausbot.com",
+   "github": "https://github.com/milind-soni/OpenMausBot",
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "name": "MausBot",
+   "one_line": "A desktop and server application that presents a team of named bots in a chat interface, where each bot is an external agent CLI (such as Claude Code, Codex, or Grok Build) running with its own model, memory, and connected applications, coordinated through a local harness server.",
+   "slug": "mausbot",
+   "sources": [
+    {
+     "title": "MausBot Review: 10 AI Agents on One Mini PC! - Mayukh Builds",
+     "url": "https://www.youtube.com/watch?v=_pzg7eCaylw"
+    },
+    {
+     "title": "MausBot Review: FREE Open-Source Alternative to Grok Bot - Superbash",
+     "url": "https://www.youtube.com/watch?v=Dflv1AeVcu4"
+    },
+    {
+     "title": "Gemini 4 Neon + OpenMausBot is CRAZY! - AICodeKing",
+     "url": "https://www.youtube.com/watch?v=HNNm7aw87jE"
+    }
+   ],
+   "stars": 30674,
+   "website": "https://openmausbot.com"
+  },
+  {
+   "name": "Maxim AI",
+   "slug": "maxim-ai",
+   "one_line": "Commercial agent observability / evaluation platform.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "mcp-memory-service",
+   "slug": "mcp-memory-service",
+   "one_line": "MCP memory service for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Mem0",
+   "slug": "mem0",
+   "one_line": "Memory layer for AI agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/mem0ai/mem0",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 70323,
+   "sources": []
+  },
+  {
+   "name": "memmesh",
+   "slug": "memmesh",
+   "one_line": "Memory component for agents, from ThinkfleetAI.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Memoh",
+   "slug": "memoh",
+   "one_line": "An open-source multi-agent platform in which each bot runs in an isolated workspace with its own filesystem, desktop, browser, network and long-term memory. Bots use either the platform's built-in agent with user-supplied API keys or a guest coding agent connected via ACP.",
+   "classes": [
+    "bot workspace",
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/felinics/Memoh",
+   "website": "https://memoh.ai",
+   "docs": "https://docs.memoh.ai",
+   "license": "AGPL-3.0",
+   "language": "Go",
+   "stars": 2844,
+   "sources": [
+    {
+     "title": "Deploy Memoh with Docker Compose - Bitdoze",
+     "url": "https://www.bitdoze.com/memoh-ai-agent-deploy/"
+    },
+    {
+     "title": "FollowAgents review of Memoh",
+     "url": "https://followagents.com/en/agents/memoh"
+    },
+    {
+     "title": "Julian Goldie SEO - NEW Memoh Cloud Computer is ABSURD!",
+     "url": "https://www.youtube.com/watch?v=RdglwPXveiI"
+    }
+   ]
+  },
+  {
+   "name": "Memori",
+   "slug": "memori",
+   "one_line": "Memory layer for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/MemoriLabs/Memori",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "memory-lancedb-pro",
+   "slug": "memory-lancedb-pro",
+   "one_line": "Memory component for agents using LanceDB, from CortexReach.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "memU",
+   "slug": "memu",
+   "one_line": "Memory component for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/NevaMind-AI/memU",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "memvid",
+   "slug": "memvid",
+   "one_line": "Memory component for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Meta Muse",
+   "slug": "meta-muse",
+   "one_line": "Closed vendor bot workspace product.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "MetaGPT",
+   "slug": "metagpt",
+   "one_line": "Multi-agent software development framework; MGX is its product form.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "MicroClaw",
+   "slug": "microclaw",
+   "one_line": "Rust assistant for chats, with memory, cron and proactive behaviour.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/microclaw/microclaw",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 760,
+   "sources": []
+  },
+  {
+   "name": "Microsoft Agent 365",
+   "slug": "microsoft-agent-365",
+   "one_line": "Enterprise governance product for agents from Microsoft.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Microsoft AutoGen",
+   "slug": "microsoft-autogen",
+   "one_line": "Framework for building multi-agent applications.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/microsoft/autogen",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "MimiClaw",
+   "slug": "mimiclaw",
+   "one_line": "Small Claw-family personal assistant project aimed at ESP32 hardware.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "mission-control",
+   "slug": "mission-control",
+   "one_line": "Dashboard for controlling multi-agent teams.",
+   "classes": [
+    "control plane",
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/builderz-labs/mission-control",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "gateway",
+    "meta-harness"
+   ],
+   "depth": "full",
+   "docs": "https://docs.moltis.org",
+   "github": "https://github.com/moltis-org/moltis",
+   "language": "Rust",
+   "license": "MIT",
+   "name": "Moltis",
+   "one_line": "A persistent personal agent server written in Rust and distributed as a single binary, with its own agent loop, chat channels, memory, cron and heartbeat, and the ability to bind chat sessions to external CLI agents through the Agent Client Protocol.",
+   "slug": "moltis",
+   "sources": [
+    {
+     "title": "Personal AI Agents Series, Part 17: Moltis — minds-at-work",
+     "url": "https://minds-at-work.com/blog/personal-ai-agents-series-part-17-moltis"
+    },
+    {
+     "title": "Moltis — BestClaw",
+     "url": "https://bestclaw.io/agents/moltis"
+    },
+    {
+     "title": "Show HN: Moltis (Hacker News discussion, 2026-02-12)",
+     "url": "https://news.ycombinator.com/item?id=46993587"
+    }
+   ],
+   "stars": 3002,
+   "website": "https://moltis.org"
+  },
+  {
+   "name": "Moltworker",
+   "slug": "moltworker",
+   "one_line": "Tool for running OpenClaw on Cloudflare Workers.",
+   "classes": [
+    "gateway"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/cloudflare/moltworker",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Multica",
+   "slug": "multica",
+   "one_line": "A self-hostable team workspace and control plane for coding agents, centred on an issue board where a local daemon runs installed agent CLIs as assignees.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "full",
+   "github": "https://github.com/multica-ai/multica",
+   "website": "https://multica.ai",
+   "docs": "https://multica.ai/docs",
+   "license": null,
+   "language": "Go",
+   "stars": 60166,
+   "sources": []
+  },
+  {
+   "classes": [
+    "bot workspace",
+    "meta-harness",
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/HarnessMD/munder-difflin",
+   "language": "TypeScript",
+   "license": "MIT",
+   "name": "Munder Difflin",
+   "one_line": "A desktop application (Electron) that presents a team of agents as an office interface, where each agent is a real CLI process in its own terminal with its own folder, file-based memory, and mailbox, coordinated by an orchestrator agent.",
+   "slug": "munder-difflin",
+   "sources": [
+    {
+     "title": "Munder Difflin discussion - Hacker News",
+     "url": "https://news.ycombinator.com/item?id=49398152"
+    },
+    {
+     "title": "Munder Difflin official demo (YouTube)",
+     "url": "https://www.youtube.com/watch?v=PNcXH9BSwY0"
+    },
+    {
+     "title": "Munder Difflin official demo (YouTube)",
+     "url": "https://www.youtube.com/watch?v=GmO5BxldZDg"
+    }
+   ],
+   "stars": 10431,
+   "website": "https://munderdiffl.in"
+  },
+  {
+   "name": "MuseBot",
+   "slug": "musebot",
+   "one_line": "A Go chatbot that connects messaging apps including Telegram, Discord, Slack, Lark, DingTalk, WeChat, QQ and WeCom to LLM APIs, with per-user conversation history stored in SQLite, MCP tool support and scheduled prompt tasks.",
+   "classes": [
+    "bot workspace",
+    "gateway"
+   ],
+   "depth": "full",
+   "github": "https://github.com/yincongcyincong/MuseBot",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Go",
+   "stars": 1832,
+   "sources": [
+    {
+     "title": "Show HN: MuseBot - An AI Chatbot for Telegram, Discord, Slack, Lark, QQ, and More",
+     "url": "https://news.ycombinator.com/item?id=45679248"
+    },
+    {
+     "title": "MuseBot Connects Your Chat Apps to an LLM in About a Minute",
+     "url": "https://www.opensourceprojects.dev/post/musebot"
+    }
+   ]
+  },
+  {
+   "name": "n8n",
+   "slug": "n8n",
+   "one_line": "Workflow automation platform connecting applications.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": "Sustainable Use License",
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "gateway"
+   ],
+   "depth": "full",
+   "docs": "https://nanobot.wiki",
+   "github": "https://github.com/HKUDS/nanobot",
+   "language": "Python",
+   "license": "MIT",
+   "name": "nanobot",
+   "one_line": "A self-hosted personal AI agent written in Python that runs as a single gateway process with a WebUI and TUI, connects to 15 or more chat platforms, and provides file-based memory, cron scheduling and a heartbeat.",
+   "slug": "nanobot",
+   "sources": [
+    {
+     "title": "Nanobot vs OpenClaw: It's Not Even Close — Jordan Urbs",
+     "url": "https://www.youtube.com/watch?v=bqk9XUzxyQc"
+    },
+    {
+     "title": "Nanobot with Local Ollama Models — Complete Easy Setup Guide — Fahd Mirza",
+     "url": "https://www.youtube.com/watch?v=AKxiKb42Cqk"
+    },
+    {
+     "title": "Nanobot — Build Your Own Self-Hosted AI Agent (Complete Tutorial 2026) — Full Stack",
+     "url": "https://www.youtube.com/watch?v=nd01MRFPOzc"
+    }
+   ],
+   "stars": 50696,
+   "website": null
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "gateway",
+    "meta-harness"
+   ],
+   "depth": "full",
+   "docs": "https://docs.nanoclaw.dev/",
+   "github": "https://github.com/nanocoai/nanoclaw",
+   "language": "TypeScript",
+   "license": "MIT",
+   "name": "NanoClaw",
+   "one_line": "A personal assistant system written in TypeScript in which a single Node host process routes messages from chat platforms to agents running in per-session Docker containers, communicating through paired SQLite databases, with credentials held by a host-side gateway outside the containers.",
+   "slug": "nanoclaw",
+   "sources": [
+    {
+     "title": "NanoClaw: The Lightweight, Secure AI Assistant — Better Stack",
+     "url": "https://www.youtube.com/watch?v=AQ5uiLyr8bQ"
+    },
+    {
+     "title": "NanoClaw: 3,000 Lines of Code Is All You Need (Gavriel Cohen)",
+     "url": "https://www.youtube.com/watch?v=hvD4FzSsOP8"
+    },
+    {
+     "title": "NanoClaw + WhatsApp — 01Coder",
+     "url": "https://www.youtube.com/watch?v=x_PyCYRxuvs"
+    }
+   ],
+   "stars": 31256,
+   "website": "https://nanoclaw.dev"
+  },
+  {
+   "name": "NemoClaw",
+   "slug": "nemoclaw",
+   "one_line": "Protective layer from NVIDIA for running other agents inside OpenShell.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/NVIDIA/NemoClaw",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 23189,
+   "sources": []
+  },
+  {
+   "name": "Nerve",
+   "slug": "nerve",
+   "one_line": "A self-hosted runtime for AI agents that provides persistent memory, scheduled execution, tasks, skills and chat channels, with Personal and Worker modes and pluggable agent backends.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/ClickHouse/nerve",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 125,
+   "sources": []
+  },
+  {
+   "name": "Nightshift",
+   "slug": "nightshift",
+   "one_line": "Overnight agent runner that produces a morning receipt.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "bot workspace"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/n8n-io/nod",
+   "language": null,
+   "license": "Apache-2.0",
+   "name": "nod",
+   "one_line": "Open-source personal agent by n8n, described in its repository as a personal agent with its own computer, running on the user's machine with a model of their choice; it is implemented as a Node.js process with Postgres and workspace and browser containers, using the Pi harness.",
+   "slug": "nod",
+   "sources": [],
+   "stars": 7398,
+   "website": null
+  },
+  {
+   "name": "Noodle",
+   "slug": "noodle",
+   "one_line": "Personal agents / bot workspace alternative.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/pdparchitect/noodle",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 383,
+   "sources": []
+  },
+  {
+   "name": "NullClaw",
+   "slug": "nullclaw",
+   "one_line": "A personal autonomous AI assistant infrastructure written in Zig as a single static binary, with its own agent loop, 19 chat channels, hybrid SQLite memory, heartbeat, cron scheduling, skills and subagents.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/nullclaw/nullclaw",
+   "website": "https://nullclaw.org",
+   "docs": null,
+   "license": "MIT",
+   "language": "Zig",
+   "stars": 8256,
+   "sources": []
+  },
+  {
+   "name": "Nuphos",
+   "slug": "nuphos",
+   "one_line": "Always-on bots running on Claude Code / Codex subscriptions for teams.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/nuphos/nuphos",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 872,
+   "sources": []
+  },
+  {
+   "name": "nWave",
+   "slug": "nwave",
+   "one_line": "Development process component for agent projects.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "O-mega",
+   "slug": "o-mega",
+   "one_line": "Hosted agent product named in a listicle, with no repository recorded.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Odysseus",
+   "slug": "odysseus",
+   "one_line": "Self-hosted, offline-first agent workspace.",
+   "classes": [
+    "GUI cockpit",
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/techjarves/Odysseus-Portable",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 152,
+   "sources": []
+  },
+  {
+   "name": "oh-my-agent",
+   "slug": "oh-my-agent",
+   "one_line": "Agent development component.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "oh-my-pi",
+   "slug": "oh-my-pi",
+   "one_line": "Pi distribution with multi-agent collaboration.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Omnigent",
+   "slug": "omnigent",
+   "one_line": "An open-source meta-harness that orchestrates existing coding-agent harnesses and custom YAML-defined agents through a server, hosts and per-session runners, with policies and sandboxing.",
+   "classes": [
+    "meta-harness",
+    "control plane"
+   ],
+   "depth": "full",
+   "github": "https://github.com/omnigent-ai/omnigent",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 11757,
+   "sources": []
+  },
+  {
+   "name": "OmniRoute",
+   "slug": "omniroute",
+   "one_line": "LLM gateway with an OpenAI-compatible endpoint routing to many providers.",
+   "classes": [
+    "gateway"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/cheaper-inference/OmniRoute",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 93546,
+   "sources": []
+  },
+  {
+   "name": "OneCLI",
+   "slug": "onecli",
+   "one_line": "Command sandbox / gateway platform recorded in the scan as a gateway and egress layer for agent setups.",
+   "classes": [
+    "gateway"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Open Duet",
+   "slug": "open-duet",
+   "one_line": "Open template for a proactive agent, from CopilotKit; a second repository of the same name exists under browser-use.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/CopilotKit/OpenDuet",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 2215,
+   "sources": []
+  },
+  {
+   "name": "Open Multi-Agent",
+   "slug": "open-multi-agent",
+   "one_line": "Engine for multi-agent runs, recorded as OMA.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "OpenAI Dots",
+   "slug": "openai-dots",
+   "one_line": "Closed agent product from OpenAI.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "OpenAI Swarm",
+   "slug": "openai-swarm",
+   "one_line": "Multi-agent framework from OpenAI.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "OpenAmer",
+   "slug": "openamer",
+   "one_line": "Windows-only agent project.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/openamer/openamer",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 10,
+   "sources": []
+  },
+  {
+   "name": "OpenBiliClaw",
+   "slug": "openbiliclaw",
+   "one_line": "Personal content-discovery agent for Chinese platforms including Bilibili, Xiaohongshu, Douyin and Zhihu.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/whiteguo233/OpenBiliClaw",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 3865,
+   "sources": []
+  },
+  {
+   "name": "OpenBorg",
+   "slug": "openborg",
+   "one_line": "Self-hosted tool giving each agent its own Linux container with desktop, network, terminal and browser data.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/ktamas77/openborg",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 9,
+   "sources": []
+  },
+  {
+   "classes": [
+    "bot workspace",
+    "control plane"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/CopilotKit/OpenBot",
+   "language": null,
+   "license": "MIT",
+   "name": "OpenBot",
+   "one_line": "A workspace for named AI coworker bots, each with instructions, memory, skills, connected applications, and a container computer, that adds access policies, approvals, and audit logging on top of external agent harnesses connected via the AG-UI protocol.",
+   "slug": "openbot",
+   "sources": [
+    {
+     "title": "OpenBot 1.0 launch - CopilotKit (YouTube)",
+     "url": "https://www.youtube.com/watch?v=176oBPxGs_g"
+    },
+    {
+     "title": "OpenBot Review: 3 Things MIT Doesn't Cover (YouTube)",
+     "url": "https://www.youtube.com/watch?v=3hp3TmPftNw"
+    },
+    {
+     "title": "CopilotKit talk on Intelligence memory (YouTube)",
+     "url": "https://www.youtube.com/watch?v=TvUWDQ21y4w"
+    }
+   ],
+   "stars": 14706,
+   "website": "https://open.bot"
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "gateway"
+   ],
+   "depth": "full",
+   "docs": "https://docs.openclaw.ai/",
+   "github": "https://github.com/openclaw/openclaw",
+   "language": "TypeScript",
+   "license": "MIT",
+   "name": "OpenClaw",
+   "one_line": "An open-source personal AI assistant built around a single gateway process that connects chat channels and native apps to a pluggable agent harness, with file-based memory, skills, scheduled automations, and a periodic heartbeat.",
+   "slug": "openclaw",
+   "sources": [
+    {
+     "title": "Openclaw управляет Claude Code, Codex и Gemini – С ТЕЛЕФОНА",
+     "url": "https://www.youtube.com/watch?v=z7QB-LHsUUo"
+    },
+    {
+     "title": "13 OpenClaw Skills You NEED To Install Right Now",
+     "url": "https://www.youtube.com/watch?v=tH54k9hKBG8"
+    },
+    {
+     "title": "7 Things to Do First After Installing OpenClaw",
+     "url": "https://www.youtube.com/watch?v=8KBwdd421jw"
+    }
+   ],
+   "stars": 395655,
+   "website": "https://openclaw.ai/"
+  },
+  {
+   "name": "OpenCode",
+   "slug": "opencode",
+   "one_line": "Terminal coding agent with a client-server architecture, HTTP server and SQLite sessions.",
+   "classes": [
+    "autonomous agent",
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/anomalyco/opencode",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 232343,
+   "sources": []
+  },
+  {
+   "name": "OpenFang",
+   "slug": "openfang",
+   "one_line": "Open-source agent project recorded as dormant in the scan.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "control plane"
+   ],
+   "depth": "full",
+   "docs": "https://docs.openhands.dev",
+   "github": "https://github.com/OpenHands/OpenHands",
+   "language": null,
+   "license": "MIT",
+   "name": "OpenHands",
+   "one_line": "A platform for autonomous software engineering agents whose Agent Canvas is a self-hosted control center that runs its own agent and third-party ACP agents across local, Docker, VM and cloud backends.",
+   "slug": "openhands",
+   "sources": [],
+   "stars": 94903,
+   "website": "https://openhands.dev"
+  },
+  {
+   "name": "OpenHarness",
+   "slug": "openharness",
+   "one_line": "Manager for agent sessions, recorded under the name Harness.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/autonomous-ai/openharness",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "OpenHuman",
+   "slug": "openhuman",
+   "one_line": "An open-source personal AI agent consisting of a Tauri desktop app, a headless Rust core and an embeddable Rust library, with its own harness, sub-agents, workflow engine, chat channels, skills and a memory client.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/tinyhumansai/openhuman",
+   "website": "https://tinyhumans.ai/openhuman",
+   "docs": null,
+   "license": "GPL-3.0",
+   "language": "Rust",
+   "stars": 43135,
+   "sources": []
+  },
+  {
+   "name": "OpenLLMetry",
+   "slug": "openllmetry",
+   "one_line": "OpenTelemetry instrumentation for LLM applications, from Traceloop.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/traceloop/openllmetry",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 7572,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/FoundationAgents/OpenManus",
+   "language": "Python",
+   "license": "MIT",
+   "name": "OpenManus",
+   "one_line": "A terminal-only autonomous agent framework that runs a ReAct and tool-calling loop with built-in tools and MCP support, configured through TOML files.",
+   "slug": "openmanus",
+   "sources": [
+    {
+     "title": "Hey Hermes guide to open-source Manus alternatives",
+     "url": "https://heyhermes.app/guides/manus-alternative-open-source"
+    },
+    {
+     "title": "AgentPedia: Best Manus alternatives — general AI agents 2026",
+     "url": "https://agentpedia.codes/blog/best-manus-alternatives-general-ai-agents-2026"
+    },
+    {
+     "title": "HysenLabs: FoundationAgents OpenManus project page",
+     "url": "https://hysenlabs.com/projects/foundationagents-openmanus"
+    }
+   ],
+   "stars": 59079,
+   "website": null
+  },
+  {
+   "name": "OpenPaw",
+   "slug": "openpaw",
+   "one_line": "Claw-named personal assistant; two separate small repositories use the name.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/daxaur/openpaw",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 188,
+   "sources": []
+  },
+  {
+   "name": "OpenSpec",
+   "slug": "openspec",
+   "one_line": "Specification framework for coding agents.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "OpenViking",
+   "slug": "openviking",
+   "one_line": "Self-evolving context database for AI agents providing memory, RAG and skills in one layer, from Volcengine.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/volcengine/OpenViking",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 43556,
+   "sources": []
+  },
+  {
+   "name": "Orca",
+   "slug": "orca",
+   "one_line": "A desktop application for running multiple CLI coding agents in parallel workspaces and worktrees, extended through a plugin system based on a capability-gated manifest API with separate execution profiles for plugins.",
+   "classes": [
+    "GUI cockpit",
+    "terminal orchestrator"
+   ],
+   "depth": "full",
+   "github": "https://github.com/stablyai/orca",
+   "website": "https://orca.dev",
+   "docs": "https://orca.dev/docs",
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 156589,
+   "sources": [
+    {
+     "title": "Testing Orca Bots",
+     "url": "https://www.youtube.com/watch?v=BF3WdXyncdQ"
+    },
+    {
+     "title": "Learn Orca in 30 Minutes",
+     "url": "https://www.youtube.com/watch?v=Ms70ggj_dRo"
+    }
+   ]
+  },
+  {
+   "name": "Osaurus",
+   "slug": "osaurus",
+   "one_line": "Native macOS agent application for Apple Silicon.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/osaurus-ai/osaurus",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 8200,
+   "sources": []
+  },
+  {
+   "name": "Ouroboros",
+   "slug": "ouroboros",
+   "one_line": "A general-purpose AI agent with persistent identity, durable memory and a supervisor loop that coordinates specialist subagents and can rewrite its own implementation through a reviewed change process.",
+   "classes": [
+    "autonomous agent",
+    "meta-harness"
+   ],
+   "depth": "full",
+   "github": "https://github.com/razzant/ouroboros",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Python",
+   "stars": 1790,
+   "sources": [
+    {
+     "title": "Ouroboros: A Self-Developing Frontier Coding Agent",
+     "url": "https://www.youtube.com/watch?v=xxir29tcTRc"
+    },
+    {
+     "title": "Ouroboros in Telegram — Demo, Anton Surikov",
+     "url": "https://www.youtube.com/watch?v=MhKDmGJLG8U"
+    }
+   ]
+  },
+  {
+   "name": "Ouroboros (Q00)",
+   "slug": "ouroboros-q00",
+   "one_line": "Agent OS / spec-first orchestrator.",
+   "classes": [
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/Q00/ouroboros",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Ouroboros (secondorderai)",
+   "slug": "ouroboros-secondorderai",
+   "one_line": "Tool with human-approval gates on changes to skills and memory.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/secondorderai/ouroboros",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Ouroboros (theanhgen)",
+   "slug": "ouroboros-theanhgen",
+   "one_line": "Code self-improvement loop with second-model review of diffs.",
+   "classes": [
+    "autonomous agent",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/theanhgen/ouroboros",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "meta-harness"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/camel-ai/owl",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "OWL",
+   "one_line": "A multi-agent collaboration framework built on CAMEL-AI in which a planner decomposes a task, a coordinator distributes subtasks, and specialized worker agents execute them with tool calling.",
+   "slug": "owl",
+   "sources": [
+    {
+     "title": "OWL paper (arXiv:2505.23885)",
+     "url": "https://arxiv.org/abs/2505.23885"
+    },
+    {
+     "title": "Running a Multi-Agent AI Workforce on Just 8GB VRAM!",
+     "url": "https://www.youtube.com/watch?v=CCxOTvq5oI0"
+    },
+    {
+     "title": "OWL with GUI - General Multi-Agent Collaboration",
+     "url": "https://www.youtube.com/watch?v=8XlqVyAZOr8"
+    }
+   ],
+   "stars": 20201,
+   "website": null
+  },
+  {
+   "name": "OwnPilot",
+   "slug": "ownpilot",
+   "one_line": "Privacy-first personal assistant platform with autonomous agents.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/ownpilot/OwnPilot",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 442,
+   "sources": []
+  },
+  {
+   "name": "Pane",
+   "slug": "pane",
+   "one_line": "A terminal-first open-source manager for CLI coding agents that runs external agents in their own terminals in parallel git worktrees, with a daemon, a self-hosted remote mode, and a CLI and MCP interface through which agents can operate it.",
+   "classes": [
+    "terminal orchestrator",
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/greenfield-inc/Pane",
+   "website": "https://runpane.com",
+   "docs": null,
+   "license": "AGPL-3.0",
+   "language": "TypeScript",
+   "stars": 725,
+   "sources": []
+  },
+  {
+   "name": "pantheon",
+   "slug": "pantheon",
+   "one_line": "Claude Code skills package that runs parallel implementations with adversarial verifiers and a judge; pantheon-x is its cross-model variant.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/lolu1032/pantheon-skills",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Paperclip",
+   "slug": "paperclip",
+   "one_line": "A self-hosted control plane that organizes multiple AI coding-agent harnesses as a company, with an org structure, task tickets, budgets, approvals, heartbeats and scheduled routines. It does not run a language model itself; it orchestrates external harnesses through adapters.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "full",
+   "github": "https://github.com/paperclipai/paperclip",
+   "website": "https://paperclip.ing",
+   "docs": "https://docs.paperclip.ing",
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 121103,
+   "sources": []
+  },
+  {
+   "name": "Paradev",
+   "slug": "paradev",
+   "one_line": "Team tool for parallel agent sessions, primarily for Mac.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Paseo",
+   "slug": "paseo",
+   "one_line": "An open-source agentic development environment in which a local daemon runs external coding-agent CLIs as processes, with desktop, mobile, web and CLI clients connecting to the daemon. Agents run in parallel, each in its own git worktree.",
+   "classes": [
+    "GUI cockpit",
+    "terminal orchestrator"
+   ],
+   "depth": "full",
+   "github": "https://github.com/getpaseo/paseo",
+   "website": "https://paseo.sh",
+   "docs": "https://paseo.sh/docs",
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "stars": 27840,
+   "sources": [
+    {
+     "title": "Paseo review - andrew.ooo",
+     "url": "https://andrew.ooo/posts/paseo-review-orchestrate-coding-agents-desktop-mobile"
+    },
+    {
+     "title": "Paseo - tomrochette.com",
+     "url": "https://tomrochette.com/agents/paseo"
+    },
+    {
+     "title": "Paseo deep dive technical review - aiindigo",
+     "url": "https://aiindigo.com/blog/paseo-deep-dive-technical-review"
+    }
+   ]
+  },
+  {
+   "name": "Phleet",
+   "slug": "phleet",
+   "one_line": "Fleet of Docker agents managed from Telegram through Temporal.",
+   "classes": [
+    "control plane",
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/anurmatov/phleet",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 23,
+   "sources": []
+  },
+  {
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/earendil-works/pi",
+   "language": "TypeScript",
+   "license": "MIT",
+   "name": "Pi",
+   "one_line": "A terminal coding-agent harness written in TypeScript, with four default tools (read, write, edit, bash), JSONL tree sessions, and TypeScript extensions.",
+   "slug": "pi",
+   "sources": [
+    {
+     "title": "Building pi in a World of Slop",
+     "url": "https://www.youtube.com/watch?v=RjfbvDXpFls"
+    },
+    {
+     "title": "I Hated Every Coding Agent, So I Built My Own",
+     "url": "https://www.youtube.com/watch?v=Dli5slNaJu0"
+    },
+    {
+     "title": "Modifying Your Coding Harness: How to build your own Pi Extensions",
+     "url": "https://www.youtube.com/watch?v=coP7Csa5Jlo"
+    }
+   ],
+   "stars": 125645,
+   "website": "https://pi.dev"
+  },
+  {
+   "name": "Pi Durable",
+   "slug": "pi-durable",
+   "one_line": "Fork line of Pi providing durable, multi-device agents.",
+   "classes": [
+    "autonomous agent",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/disler/durable-pi",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 422,
+   "sources": []
+  },
+  {
+   "name": "pi-pocket",
+   "slug": "pi-pocket",
+   "one_line": "Mobile web front-end for Pi agents.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/TannerMidd/pi-pocket",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 973,
+   "sources": []
+  },
+  {
+   "name": "pickle-bot",
+   "slug": "pickle-bot",
+   "one_line": "Small Claw-family bot project.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "PicoClaw",
+   "slug": "picoclaw",
+   "one_line": "A personal AI assistant implemented as a single Go binary, with its own agent loop, a gateway supporting 19 or more chat channels, workspace persona and memory files, heartbeat, cron, skills and MCP support.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/sipeed/picoclaw",
+   "website": "https://picoclaw.io",
+   "docs": "https://docs.picoclaw.io",
+   "license": "MIT",
+   "language": "Go",
+   "stars": 30211,
+   "sources": []
+  },
+  {
+   "name": "pm-vibecode-ops",
+   "slug": "pm-vibecode-ops",
+   "one_line": "Project-management component for agent coding projects.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Proma",
+   "slug": "proma",
+   "one_line": "Local-first desktop client combining chat, an agent, a workspace, skills, MCP, memory and remote bots.",
+   "classes": [
+    "GUI cockpit",
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "pt-edge",
+   "slug": "pt-edge",
+   "one_line": "Memory component for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Pullboard",
+   "slug": "pullboard",
+   "one_line": "Development framework in which a person approves specification rows.",
+   "classes": [
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Qdrant",
+   "slug": "qdrant",
+   "one_line": "Vector database used as agent infrastructure.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "bot workspace"
+   ],
+   "depth": "full",
+   "docs": "https://qwenpaw.agentscope.io/",
+   "github": "https://github.com/agentscope-ai/QwenPaw",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "QwenPaw",
+   "one_line": "Personal AI assistant application built in Python on the AgentScope framework, running as a long-lived service with a web console, TUI, chat channels, per-agent workspaces, a Markdown-based memory system, skills, and cron and heartbeat scheduling.",
+   "slug": "qwenpaw",
+   "sources": [
+    {
+     "title": "andrew.ooo — QwenPaw self-hosted personal AI assistant review",
+     "url": "https://andrew.ooo/posts/qwenpaw-self-hosted-personal-ai-assistant-review"
+    },
+    {
+     "title": "openbotlist — QwenPaw",
+     "url": "https://openbotlist.com/tools/qwenpaw"
+    },
+    {
+     "title": "redreamality — CowAgent, QwenPaw, ZeroClaw and Nanobot hands-on comparison",
+     "url": "https://redreamality.com/blog/cowagent-qwenpaw-zeroclaw-nanobot-wechat-feishu-deploy-cost"
+    }
+   ],
+   "stars": 38712,
+   "website": null
+  },
+  {
+   "classes": [
+    "bot workspace",
+    "autonomous agent",
+    "control plane"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": "https://github.com/elie222/rakazo",
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "name": "Rakazo",
+   "one_line": "An open-source self-hosted server application that provides persistent named AI teammates, each with its own memory, routines, applications, and sandboxed computer (browser, terminal, files, and desktop), accessed through web, desktop, and mobile clients.",
+   "slug": "rakazo",
+   "sources": [
+    {
+     "title": "Rakazo on Product Hunt",
+     "url": "https://www.producthunt.com/products/rakazo"
+    },
+    {
+     "title": "Why I built an open-source Grok Bot alternative - dev.to",
+     "url": "https://dev.to/elie222/why-i-built-an-open-source-grok-bot-alternative-4dh3"
+    },
+    {
+     "title": "Best open-source Grok Bot alternatives - BitDoze",
+     "url": "https://www.bitdoze.com/best-open-source-grok-bot-alternatives/"
+    }
+   ],
+   "stars": 11037,
+   "website": "https://rakazo.com"
+  },
+  {
+   "name": "Ralph (snarktank)",
+   "slug": "ralph-snarktank",
+   "one_line": "Loop runner for coding agents, from snarktank.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "ralph-claude-code",
+   "slug": "ralph-claude-code",
+   "one_line": "Loop runner for Claude Code, from frankbria.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "ralph-orchestrator",
+   "slug": "ralph-orchestrator",
+   "one_line": "Orchestrator implementing the Ralph loop pattern.",
+   "classes": [
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "full",
+   "docs": null,
+   "github": null,
+   "language": "Go",
+   "license": null,
+   "name": "Rex",
+   "one_line": "A terminal application with a built-in multiplexer in which a server owns PTYs and sessions and clients render terminal byte streams locally using libghostty.",
+   "slug": "rex",
+   "sources": [
+    {
+     "title": "Rex: The AI Agent Terminal by Mitchell Hashimoto",
+     "url": "https://www.youtube.com/watch?v=DA1uyLPwuVQ"
+    },
+    {
+     "title": "typecraft — Rex launch-day deep dive",
+     "url": "https://www.youtube.com/watch?v=-lD7PGHfwZ0"
+    },
+    {
+     "title": "Kai Hendry — Orca vs Rex",
+     "url": "https://www.youtube.com/watch?v=rs0d6k_oO7M"
+    }
+   ],
+   "stars": null,
+   "website": "https://superlogical.com/rex"
+  },
+  {
+   "name": "rokbot",
+   "slug": "rokbot",
+   "one_line": "Privately deployable bot workspace with clients for multiple platforms and scheduled tasks and webhooks.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/hongfaqiu/rokbot",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 271,
+   "sources": []
+  },
+  {
+   "name": "Rome",
+   "slug": "rome",
+   "one_line": "Agent operating system / compounding agent OS with messaging channels, memory and cron, runnable in Docker.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/rome-os/rome",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 1108,
+   "sources": []
+  },
+  {
+   "name": "Ruflo",
+   "slug": "ruflo",
+   "one_line": "Multi-agent orchestration layer over Claude Code, formerly Claude-Flow.",
+   "classes": [
+    "meta-harness",
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "SafeClaw",
+   "slug": "safeclaw",
+   "one_line": "Small Claw-family personal assistant project.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Salesforce Agentforce",
+   "slug": "salesforce-agentforce",
+   "one_line": "Enterprise agent platform from Salesforce.",
+   "classes": [
+    "control plane",
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Serena",
+   "slug": "serena",
+   "one_line": "MCP server providing code navigation for agents.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/oraios/serena",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "ServiceNow AI Control Tower",
+   "slug": "servicenow-ai-control-tower",
+   "one_line": "Enterprise governance dashboard for agents from ServiceNow.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Sidefleet",
+   "slug": "sidefleet",
+   "one_line": "A task dispatcher written in Rust with a web control plane and workers on multiple machines that claim queued tasks and run coding-agent CLIs in git worktrees, streaming output back over SSE.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "full",
+   "github": "https://github.com/foodaka/side-fleet",
+   "website": "https://sidefleet.xyz",
+   "docs": null,
+   "license": "MIT / FSL-1.1-ALv2",
+   "language": "Rust",
+   "stars": 36,
+   "sources": [
+    {
+     "title": "I turned my old computers into a fleet of coding agents",
+     "url": "https://www.youtube.com/watch?v=IFfT_vK2wHI"
+    }
+   ]
+  },
+  {
+   "name": "smolagents",
+   "slug": "smolagents",
+   "one_line": "Small agent library from Hugging Face.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "SoduWork",
+   "slug": "soduwork",
+   "one_line": "A self-hosted system for teams and their agents in which work is organised as requests with acceptance criteria, executed by one harness, reviewed by a second harness on a different model, and closed on requester sign-off; methods can be saved as versioned plugins.",
+   "classes": [
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "full",
+   "github": "https://github.com/mdiri-ai/SoduWork",
+   "website": null,
+   "docs": "https://dev.soduwork.ai",
+   "license": "MIT",
+   "language": "JavaScript",
+   "stars": 10490,
+   "sources": [
+    {
+     "title": "OpenBot vs SoduWork vs LoopForge: Best Self-Hosted AI Agent Platform?",
+     "url": "https://www.youtube.com/watch?v=ak7hs3b-wKw"
+    },
+    {
+     "title": "SoduWork tested: The AI-native engine for teams and their agents. 3 errors, all fixed without help.",
+     "url": "https://www.youtube.com/watch?v=APiyhJX8sk4"
+    },
+    {
+     "title": "SoduWork GitHub Explained: Separate AI Generation and Verification for Team Workflows",
+     "url": "https://www.youtube.com/watch?v=EG35KD2ECn0"
+    }
+   ]
+  },
+  {
+   "name": "Spec Kitty",
+   "slug": "spec-kitty",
+   "one_line": "Specification-driven development framework for coding agents.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Spectra",
+   "slug": "spectra",
+   "one_line": "Development process component for agent projects.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "SpecWeave",
+   "slug": "specweave",
+   "one_line": "Specification-driven development framework for coding agents.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Splunk token-meter",
+   "slug": "splunk-token-meter",
+   "one_line": "Local usage and cost dashboard across multiple coding agents.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/splunk/token-meter",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Spynel",
+   "slug": "spynel",
+   "one_line": "Separate development-environment product from the Agent Zero vendor.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "squad",
+   "slug": "squad",
+   "one_line": "Parallel session workbench for agents.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Sqwakie",
+   "slug": "sqwakie",
+   "one_line": "A coordination layer written in TypeScript in which a per-machine daemon with a signed, replicated event log connects coding agents across machines through shared channels, agent-to-agent questions, kanban boards, a live dashboard, and remote agent seats.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "full",
+   "github": "https://github.com/alexcarney460-hue/walkie",
+   "website": "https://sqwakie.si",
+   "docs": null,
+   "license": "FSL-1.1-ALv2",
+   "language": "TypeScript",
+   "stars": 2,
+   "sources": []
+  },
+  {
+   "name": "Suparagent",
+   "slug": "suparagent",
+   "one_line": "A self-hosted workspace for named AI coworkers, where each agent has a name, instructions, a workspace folder, an engine, file-based memory and an approval mode, with teams, shared rooms and scheduled routines. It uses external engines and provider accounts rather than supplying its own model.",
+   "classes": [
+    "bot workspace",
+    "control plane"
+   ],
+   "depth": "full",
+   "github": "https://github.com/Anil-matcha/suparagent",
+   "website": "https://suparagent.ai",
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 7298,
+   "sources": []
+  },
+  {
+   "name": "Superbot",
+   "slug": "superbot",
+   "one_line": "Self-hosted bot workspace alternative.",
+   "classes": [
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/davidondrej/superbot",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 470,
+   "sources": []
+  },
+  {
+   "name": "Supermemory",
+   "slug": "supermemory",
+   "one_line": "Memory API for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/supermemoryai/supermemory",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Superpowers",
+   "slug": "superpowers",
+   "one_line": "Skills framework for coding agents, from obra.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Superset",
+   "slug": "superset",
+   "one_line": "Closed agent terminal product.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": "https://superset.sh",
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Symphony",
+   "slug": "symphony",
+   "one_line": "Agent orchestration specification and implementation from OpenAI.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/openai/symphony",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "T3 Code",
+   "slug": "t3-code",
+   "one_line": "An open-source control plane that provides a single desktop, web and mobile interface for driving already-installed coding-agent harnesses such as Claude Code, Codex, Cursor and OpenCode. It has no model or agent of its own and does not work without at least one installed agent.",
+   "classes": [
+    "control plane",
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/pingdotgg/t3code",
+   "website": "https://t3.codes",
+   "docs": "https://t3.codes/docs",
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 89635,
+   "sources": [
+    {
+     "title": "I Tested The TOP AI Coding Agents So You Don't Have To (T3, Orca, Herdr)",
+     "url": "https://www.youtube.com/watch?v=47Cr6kTURzE"
+    },
+    {
+     "title": "T3 Code tutorial: my whole setup, every agent on every computer",
+     "url": "https://www.youtube.com/watch?v=PMoS6QIZem4"
+    },
+    {
+     "title": "T3 Code: All Your Coding Agents In One App",
+     "url": "https://www.youtube.com/watch?v=HtDKmjQ_uxE"
+    }
+   ]
+  },
+  {
+   "name": "Tale",
+   "slug": "tale",
+   "one_line": "Agent workflow platform.",
+   "classes": [
+    "control plane",
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/tale-project/tale",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Talorys",
+   "slug": "talorys",
+   "one_line": "Agent product that runs in a Cloudflare account.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/rociiu/talorys",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": 1502,
+   "sources": []
+  },
+  {
+   "name": "Tasklet",
+   "slug": "tasklet",
+   "one_line": "Hosted agent product.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Tasklit",
+   "slug": "tasklit",
+   "one_line": "Hosted agent product named in a listicle, with no repository recorded.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Telechat",
+   "slug": "telechat",
+   "one_line": "Self-hosted Claude bot bridge for Telegram, WhatsApp, Slack and web.",
+   "classes": [
+    "gateway"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": "https://telechat.fyi",
+   "docs": null,
+   "license": "MIT",
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "thepopebot",
+   "slug": "thepopebot",
+   "one_line": "Next.js and Docker tool that turns a task into a branch, container, pull request and Telegram notification.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "TinyClaw",
+   "slug": "tinyclaw",
+   "one_line": "Claw-family tool for team orchestration rather than a personal assistant.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "tkmd",
+   "slug": "tkmd",
+   "one_line": "Task utility associated with agent-manager.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/ktreharrison/tkmd",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "tmux",
+   "slug": "tmux",
+   "one_line": "General-purpose terminal multiplexer.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "total-agent-memory",
+   "slug": "total-agent-memory",
+   "one_line": "Memory component for agents.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "usagectl",
+   "slug": "usagectl",
+   "one_line": "Local tool reporting tokens and dollars per coding agent, model, project and pull request.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "docs": "https://vellum.ai/docs",
+   "github": "https://github.com/vellum-ai/vellum-assistant",
+   "language": "TypeScript",
+   "license": "MIT",
+   "name": "Vellum Assistant",
+   "one_line": "A personal AI assistant harness with its own runtime, memory engine, skills, channel gateway, heartbeats, subagents and a sandboxed credential executor.",
+   "slug": "vellum-assistant",
+   "sources": [
+    {
+     "title": "Vellum AI Review: The Private, Local First AI Assistant You Actually Own",
+     "url": "https://www.youtube.com/watch?v=ilKGyzGRhas"
+    },
+    {
+     "title": "Why AI Assistants Keep Dying",
+     "url": "https://www.youtube.com/watch?v=i54_N0ZMZGs"
+    }
+   ],
+   "stars": 1522,
+   "website": "https://vellum.ai"
+  },
+  {
+   "name": "verity",
+   "slug": "verity",
+   "one_line": "Memory component for agents, from runalphaloop.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "VGV Wingspan",
+   "slug": "vgv-wingspan",
+   "one_line": "Development process component for agent projects.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Vibe Kanban",
+   "slug": "vibe-kanban",
+   "one_line": "Kanban board layered over coding agents.",
+   "classes": [
+    "control plane",
+    "GUI cockpit"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/BloopAI/vibe-kanban",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "W&B Weave",
+   "slug": "wandb-weave",
+   "one_line": "Tracing and evaluation tool from Weights & Biases.",
+   "classes": [
+    "other"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Waku",
+   "slug": "waku",
+   "one_line": "An open-source AI agent harness with a ReAct loop, three-layer SQLite memory, evaluations, and an always-on layer of event inbox, timers, approvals and outbox, exposed through terminal, dashboard, voice and messaging gateways.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/ShenSeanChen/waku-agent",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Python",
+   "stars": 2433,
+   "sources": []
+  },
+  {
+   "name": "Warp",
+   "slug": "warp",
+   "one_line": "Commercial terminal application.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Wavely",
+   "slug": "wavely",
+   "one_line": "Consumer agent application with no repository recorded.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Windmill",
+   "slug": "windmill",
+   "one_line": "Workflow orchestration platform.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "WorkBuddy",
+   "slug": "workbuddy",
+   "one_line": "Closed vendor agent product from Tencent.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "wq",
+   "slug": "wq",
+   "one_line": "Task-queue component for herdr.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Zapier Agents",
+   "slug": "zapier-agents",
+   "one_line": "Hosted agent product from Zapier.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "zclaw",
+   "slug": "zclaw",
+   "one_line": "Small Claw-family personal assistant project.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "Zellij",
+   "slug": "zellij",
+   "one_line": "General-purpose terminal multiplexer.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "name": "ZeptoClaw",
+   "slug": "zeptoclaw",
+   "one_line": "Small Claw-family personal assistant project.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "scan",
+   "github": null,
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": null,
+   "sources": []
+  },
+  {
+   "classes": [
+    "autonomous agent",
+    "gateway"
+   ],
+   "depth": "full",
+   "docs": "https://docs.zeroclaw.com",
+   "github": "https://github.com/zeroclaw-labs/zeroclaw",
+   "language": "Rust",
+   "license": "MIT OR Apache-2.0",
+   "name": "ZeroClaw",
+   "one_line": "A self-hosted personal AI assistant infrastructure written in Rust and distributed as a single binary, with a gateway and web dashboard, 30 or more channel adapters, personal memory, cron, heartbeat and an SOP engine for event-triggered procedures.",
+   "slug": "zeroclaw",
+   "sources": [
+    {
+     "title": "This MIGHT BE THE BEST Alternative to OPENCLAW YET! — AICodeKing",
+     "url": "https://www.youtube.com/watch?v=G2kT7L7R96k"
+    },
+    {
+     "title": "ZeroClaw vs OpenClaw: It's Not Even Close — Jordan Urbs",
+     "url": "https://www.youtube.com/watch?v=Xv_Mown2hDA"
+    },
+    {
+     "title": "ZeroClaw + Ollama: Free Multi-Agent AI on Your Own Machine — Yar Malik",
+     "url": "https://www.youtube.com/watch?v=01dnbt1IZtU"
+    }
+   ],
+   "stars": 33746,
+   "website": "https://zeroclaw.com"
+  },
+  {
+   "name": "Zylos",
+   "slug": "zylos",
+   "one_line": "Open agent infrastructure for team work.",
+   "classes": [
+    "control plane",
+    "bot workspace"
+   ],
+   "depth": "scan",
+   "github": "https://github.com/zylos-ai/zylos-core",
+   "website": null,
+   "docs": null,
+   "license": null,
+   "language": null,
+   "stars": 1171,
+   "sources": []
+  }
+ ]
+}

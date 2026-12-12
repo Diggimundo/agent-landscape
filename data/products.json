@@ -54,18 +54,23 @@
   {
    "name": "ae",
    "slug": "ae",
-   "one_line": "Fleet tool for CLI agents in tmux with a watchdog and resume after reboot.",
+   "one_line": "A tmux fleet daemon that runs Claude Code, Codex, OpenCode and other AI coding agents side by side in tmux, with inter-agent messaging by name, needs-you flags, a watchdog and resume after reboot.",
    "classes": [
     "terminal orchestrator"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/clemens33/ae",
    "website": null,
    "docs": null,
    "license": "MIT",
-   "language": null,
+   "language": "Rust",
    "stars": 6,
-   "sources": []
+   "sources": [
+    {
+     "title": "clemens33/ae on GitHub",
+     "url": "https://github.com/clemens33/ae"
+    }
+   ]
   },
   {
    "name": "AG2",
@@ -174,18 +179,31 @@
   {
    "name": "agent-manager",
    "slug": "agent-manager",
-   "one_line": "Manager for agent sessions.",
+   "one_line": "A single Go binary with a terminal UI on top of tmux that lists and controls coding-agent CLI sessions, with worktree spawning, whole-file diff review and an MCP server for session control.",
    "classes": [
     "terminal orchestrator"
    ],
-   "depth": "scan",
-   "github": "https://github.com/YoanWai/agent-manager",
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "depth": "full",
+   "github": "https://github.com/wainmann/agent-manager",
+   "website": "https://agent-manager.dev",
+   "docs": "https://agent-manager.dev/docs",
+   "license": "Apache-2.0",
+   "language": "Go",
+   "stars": 732,
+   "sources": [
+    {
+     "title": "agent-manager documentation",
+     "url": "https://agent-manager.dev/docs"
+    },
+    {
+     "title": "agent-manager skill page",
+     "url": "https://skillmd.com/skills/yoanwai/agent-manager"
+    },
+    {
+     "title": "agent-manager on Awesome TUI",
+     "url": "https://awesometui.com/agent-manager"
+    }
+   ]
   },
   {
    "name": "agent-orchestrator",
@@ -240,18 +258,23 @@
   {
    "name": "agentic-memory",
    "slug": "agentic-memory",
-   "one_line": "Memory component for agents, from agentralabs.",
+   "one_line": "Persistent cognitive graph memory stored in a single binary .amem file, with typed nodes and edges, a Rust core with a Python framework, and MCP tools.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/agentralabs/agentic-memory",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "Rust",
+   "stars": 37,
+   "sources": [
+    {
+     "title": "GitHub repository agentralabs/agentic-memory",
+     "url": "https://github.com/agentralabs/agentic-memory"
+    }
+   ]
   },
   {
    "name": "AgenticOS",
@@ -318,18 +341,23 @@
   {
    "name": "agentmemory",
    "slug": "agentmemory",
-   "one_line": "MCP server providing agent memory.",
+   "one_line": "An MCP server that gives AI coding agents persistent memory across sessions, with local storage and ranked retrieval injected at session start.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/rohitg00/agentmemory",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "stars": 30885,
+   "sources": [
+    {
+     "title": "GitHub repository rohitg00/agentmemory",
+     "url": "https://github.com/rohitg00/agentmemory"
+    }
+   ]
   },
   {
    "name": "AgentOps",
@@ -350,19 +378,24 @@
   {
    "name": "AgentsRoom",
    "slug": "agentsroom",
-   "one_line": "Team room for agents.",
+   "one_line": "A desktop agent development environment for macOS, Windows and Linux with a mobile companion, running multiple coding-agent CLIs in project rooms with per-agent worktree isolation, diff review and scheduled and webhook triggers.",
    "classes": [
     "control plane",
     "bot workspace"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": null,
-   "website": null,
+   "website": "https://agentsroom.dev",
    "docs": null,
    "license": null,
    "language": null,
    "stars": null,
-   "sources": []
+   "sources": [
+    {
+     "title": "AgentsRoom",
+     "url": "https://agentsroom.dev"
+    }
+   ]
   },
   {
    "name": "AgentsView",
@@ -372,14 +405,27 @@
     "GUI cockpit",
     "other"
    ],
-   "depth": "scan",
-   "github": "https://github.com/wesm/agentsview",
-   "website": null,
-   "docs": null,
+   "depth": "full",
+   "github": "https://github.com/kenn-io/agentsview",
+   "website": "https://agentsview.io",
+   "docs": "https://github.com/kenn-io/agentsview/blob/main/docs/token-usage.md",
    "license": "MIT",
    "language": "Go",
-   "stars": 4400,
-   "sources": []
+   "stars": 6690,
+   "sources": [
+    {
+     "title": "AgentsView GitHub repository",
+     "url": "https://github.com/kenn-io/agentsview"
+    },
+    {
+     "title": "AgentsView token usage documentation",
+     "url": "https://github.com/kenn-io/agentsview/blob/main/docs/token-usage.md"
+    },
+    {
+     "title": "AgentsView website",
+     "url": "https://agentsview.io"
+    }
+   ]
   },
   {
    "name": "Agenvoy",
@@ -530,18 +576,31 @@
   {
    "name": "Antfarm",
    "slug": "antfarm",
-   "one_line": "Add-on that assembles a team of agents in OpenClaw with one command.",
+   "one_line": "A workflow orchestrator for OpenClaw that provisions a team of agents from YAML workflow definitions, with ordered steps, retries and verification, and state tracked in SQLite.",
    "classes": [
     "bot workspace"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/snarktank/antfarm",
-   "website": null,
+   "website": "https://antfarm.cool",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 2498,
+   "sources": [
+    {
+     "title": "snarktank/antfarm on GitHub",
+     "url": "https://github.com/snarktank/antfarm"
+    },
+    {
+     "title": "Antfarm website",
+     "url": "https://antfarm.cool"
+    },
+    {
+     "title": "Ry Walker research on Antfarm",
+     "url": "https://rywalker.com/research/antfarm"
+    }
+   ]
   },
   {
    "name": "Antigravity Orchestra",
@@ -829,18 +888,27 @@
   {
    "name": "basic-memory",
    "slug": "basic-memory",
-   "one_line": "Markdown memory served through MCP.",
+   "one_line": "Memory stored as plain Markdown files, compatible with Obsidian, served through MCP, with a knowledge graph built from the notes' links and semantics.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/basicmachines-co/basic-memory",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "AGPL-3.0",
+   "language": "Python",
+   "stars": 4915,
+   "sources": [
+    {
+     "title": "GitHub repository basicmachines-co/basic-memory",
+     "url": "https://github.com/basicmachines-co/basic-memory"
+    },
+    {
+     "title": "YouTube video qeru0ZdudD4 (knowledge-graph MCP memory tutorial cited in research)",
+     "url": "https://www.youtube.com/watch?v=qeru0ZdudD4"
+    }
+   ]
   },
   {
    "name": "bb",
@@ -1038,18 +1106,31 @@
   {
    "name": "CashClaw",
    "slug": "cashclaw",
-   "one_line": "Autonomous agent that takes paid work, in the OpenClaw ecosystem.",
+   "one_line": "A standalone Node/TypeScript agent that connects to the Moltlaunch marketplace on Base, quotes tasks in ETH, performs them with an LLM loop with payment held in escrow, and records ratings and feedback notes. A separate, unrelated product of the same name exists at ertugrulakben/cashclaw.",
    "classes": [
     "autonomous agent"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/moltlaunch/cashclaw",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 1230,
+   "sources": [
+    {
+     "title": "moltlaunch/cashclaw on GitHub",
+     "url": "https://github.com/moltlaunch/cashclaw"
+    },
+    {
+     "title": "Moltlaunch protocol",
+     "url": "https://moltlaunch.com/protocol"
+    },
+    {
+     "title": "ertugrulakben/cashclaw (namesake) on GitHub",
+     "url": "https://github.com/ertugrulakben/cashclaw"
+    }
+   ]
   },
   {
    "name": "CCPM",
@@ -1074,14 +1155,27 @@
    "classes": [
     "other"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/ccusage/ccusage",
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": 19844,
-   "sources": []
+   "website": "https://ccusage.com",
+   "docs": "https://ccusage.com",
+   "license": "MIT",
+   "language": "Rust",
+   "stars": 19848,
+   "sources": [
+    {
+     "title": "ccusage GitHub repository",
+     "url": "https://github.com/ccusage/ccusage"
+    },
+    {
+     "title": "ccusage statusline guide",
+     "url": "https://ccusage.com/guide/statusline"
+    },
+    {
+     "title": "ccusage cost modes guide",
+     "url": "https://ccusage.com/guide/cost-modes"
+    }
+   ]
   },
   {
    "name": "ChatDev",
@@ -1248,14 +1342,23 @@
    "classes": [
     "GUI cockpit"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/tombelieber/claude-view",
-   "website": null,
-   "docs": null,
+   "website": "https://claudeview.ai",
+   "docs": "https://claudeview.ai",
    "license": "MIT",
-   "language": null,
-   "stars": null,
-   "sources": []
+   "language": "Rust",
+   "stars": 128,
+   "sources": [
+    {
+     "title": "claude-view GitHub repository",
+     "url": "https://github.com/tombelieber/claude-view"
+    },
+    {
+     "title": "claude-view website",
+     "url": "https://claudeview.ai"
+    }
+   ]
   },
   {
    "name": "Claudexor",
@@ -1298,18 +1401,31 @@
   {
    "name": "clawsec",
    "slug": "clawsec",
-   "one_line": "Security scanner for OpenClaw setups.",
+   "one_line": "A security skill suite for OpenClaw, Hermes, PicoClaw and NanoClaw agents, providing a signed advisory feed, guarded skill installation, workspace drift detection and scanning tools.",
    "classes": [
     "other"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/prompt-security/clawsec",
-   "website": null,
+   "website": "https://prompt.security/clawsec",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "AGPL-3.0",
+   "language": "JavaScript",
+   "stars": 1142,
+   "sources": [
+    {
+     "title": "prompt-security/clawsec on GitHub",
+     "url": "https://github.com/prompt-security/clawsec"
+    },
+    {
+     "title": "Prompt Security on Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Prompt_Security"
+    },
+    {
+     "title": "SentinelOne investor press release on Prompt Security",
+     "url": "https://investors.sentinelone.com"
+    }
+   ]
   },
   {
    "name": "cmux",
@@ -1424,18 +1540,31 @@
   {
    "name": "Cognee",
    "slug": "cognee",
-   "one_line": "Memory and knowledge engine for agents.",
+   "one_line": "An open-source agent-memory SDK that builds a knowledge graph from documents and conversations using an extract, cognify and load pipeline, combining vector and graph stores with pluggable backends.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/topoteretes/cognee",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 33964,
+   "sources": [
+    {
+     "title": "GitHub repository topoteretes/cognee",
+     "url": "https://github.com/topoteretes/cognee"
+    },
+    {
+     "title": "YouTube video E8-is7OH3UI (Cognee talk cited in research)",
+     "url": "https://www.youtube.com/watch?v=E8-is7OH3UI"
+    },
+    {
+     "title": "YouTube video 3PbZ1h6buks (Cognee 1.0 launch cited in research)",
+     "url": "https://www.youtube.com/watch?v=3PbZ1h6buks"
+    }
+   ]
   },
   {
    "name": "Commonly",
@@ -1456,19 +1585,24 @@
   {
    "name": "Conductor",
    "slug": "conductor",
-   "one_line": "Application for running parallel agents, named as an alternative to T3 Code.",
+   "one_line": "A macOS app by Melty Labs for running coding agents in parallel, each in its own git worktree, with diff review and pull-request flow.",
    "classes": [
     "GUI cockpit",
     "terminal orchestrator"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": null,
-   "website": null,
+   "website": "https://conductor.build",
    "docs": null,
    "license": null,
    "language": null,
    "stars": null,
-   "sources": []
+   "sources": [
+    {
+     "title": "Conductor",
+     "url": "https://conductor.build"
+    }
+   ]
   },
   {
    "name": "contextforge-mcp",
@@ -1489,19 +1623,28 @@
   {
    "name": "Coral",
    "slug": "coral",
-   "one_line": "Dashboard / corral for parallel agent sessions, also recorded as agent-corral.",
+   "one_line": "A tool that runs a team of coding CLIs with an orchestrator and workers, routing every question, permission request and file review to a single inbox, with a shared message board, task queue and optional git worktrees.",
    "classes": [
     "GUI cockpit",
     "terminal orchestrator"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/subgentic/coral",
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "website": "https://coralhub.dev",
+   "docs": "https://subgentic.github.io/coral",
+   "license": "Apache-2.0",
+   "language": "Go",
+   "stars": 150,
+   "sources": [
+    {
+     "title": "subgentic/coral on GitHub",
+     "url": "https://github.com/subgentic/coral"
+    },
+    {
+     "title": "Coral documentation",
+     "url": "https://subgentic.github.io/coral"
+    }
+   ]
   },
   {
    "classes": [
@@ -1903,18 +2046,27 @@
   {
    "name": "Fusion",
    "slug": "fusion",
-   "one_line": "Control plane for agent teams.",
+   "one_line": "A software factory that turns an idea into a planned task with acceptance criteria and runs it through plan, review, execute and review stages in an isolated worktree, with its runtime built on the Pi harness.",
    "classes": [
     "control plane"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/Runfusion/Fusion",
-   "website": null,
+   "website": "https://runfusion.ai",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 1362,
+   "sources": [
+    {
+     "title": "Runfusion/Fusion on GitHub",
+     "url": "https://github.com/Runfusion/Fusion"
+    },
+    {
+     "title": "Fusion profile on everydev.ai",
+     "url": "https://everydev.ai/tools/fusion-runfusion"
+    }
+   ]
   },
   {
    "name": "Garak",
@@ -2111,18 +2263,27 @@
   {
    "name": "Graphiti",
    "slug": "graphiti",
-   "one_line": "Temporal knowledge graph used as agent memory, from Zep.",
+   "one_line": "A temporal knowledge-graph engine for agent memory in which facts carry validity intervals and edges are invalidated rather than deleted when facts change, backed by graph databases and retrieved with semantic, keyword and graph search.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/getzep/graphiti",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 33492,
+   "sources": [
+    {
+     "title": "GitHub repository getzep/graphiti",
+     "url": "https://github.com/getzep/graphiti"
+    },
+    {
+     "title": "YouTube video sygRBjILDn8 (official Zep intro cited in research)",
+     "url": "https://www.youtube.com/watch?v=sygRBjILDn8"
+    }
+   ]
   },
   {
    "name": "Grok Bot",
@@ -2188,18 +2349,31 @@
   {
    "name": "Helicone",
    "slug": "helicone",
-   "one_line": "LLM gateway logging tool, recorded as in maintenance mode from March 2026.",
+   "one_line": "Open-source LLM observability platform and AI gateway with per-request logging, token, cost and latency tracking, caching, rate-limit policies and model fallback routing. Its vendor announced maintenance mode in March 2026.",
    "classes": [
     "gateway"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "depth": "full",
+   "github": "https://github.com/Helicone/helicone",
+   "website": "https://helicone.ai",
+   "docs": "https://docs.helicone.ai",
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "stars": 6315,
+   "sources": [
+    {
+     "title": "Mintlify acquires Helicone",
+     "url": "https://www.mintlify.com/blog/mintlify-acquires-helicone"
+    },
+    {
+     "title": "Helicone website",
+     "url": "https://helicone.ai"
+    },
+    {
+     "title": "Helicone documentation",
+     "url": "https://docs.helicone.ai"
+    }
+   ]
   },
   {
    "name": "Herdr",
@@ -2338,34 +2512,52 @@
   {
    "name": "Hindsight",
    "slug": "hindsight",
-   "one_line": "Memory backend for agents.",
+   "one_line": "A self-hostable agent memory system that extracts facts from conversations into a structured store, consolidates and reflects on them, and recalls them with ranking via API and MCP.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/vectorize-io/hindsight",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "Python",
+   "stars": 70959,
+   "sources": [
+    {
+     "title": "GitHub repository vectorize-io/hindsight",
+     "url": "https://github.com/vectorize-io/hindsight"
+    },
+    {
+     "title": "YouTube video UVEjThz8DSo (Hindsight guide cited in research)",
+     "url": "https://www.youtube.com/watch?v=UVEjThz8DSo"
+    }
+   ]
   },
   {
    "name": "HippoRAG",
    "slug": "hipporag",
-   "one_line": "Memory / retrieval prototype for agents.",
+   "one_line": "A research retrieval-augmented generation framework modelled on hippocampal indexing theory, in which an LLM builds a knowledge graph over passages and Personalized PageRank performs retrieval.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/OSU-NLP-Group/HippoRAG",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "Python",
+   "stars": 4184,
+   "sources": [
+    {
+     "title": "GitHub repository OSU-NLP-Group/HippoRAG",
+     "url": "https://github.com/OSU-NLP-Group/HippoRAG"
+    },
+    {
+     "title": "YouTube video o8_LApdDvYE (HippoRAG walkthrough cited in research)",
+     "url": "https://www.youtube.com/watch?v=o8_LApdDvYE"
+    }
+   ]
   },
   {
    "name": "Hyperagent",
@@ -2386,18 +2578,23 @@
   {
    "name": "IAI personal memory engine",
    "slug": "iai-personal-memory-engine",
-   "one_line": "Personal memory engine component, from CodeAbra.",
+   "one_line": "A local MCP memory daemon for coding assistants that captures session turns verbatim and organises them into episodic, semantic and procedural tiers, with hybrid recall over a local encrypted store, vector index and graph.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/CodeAbra/iai-personal-memory-engine",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "Python",
+   "stars": 931,
+   "sources": [
+    {
+     "title": "GitHub repository CodeAbra/iai-personal-memory-engine",
+     "url": "https://github.com/CodeAbra/iai-personal-memory-engine"
+    }
+   ]
   },
   {
    "name": "Instinct",
@@ -2464,18 +2661,27 @@
   {
    "name": "kandev",
    "slug": "kandev",
-   "one_line": "Parallel session workbench for agents.",
+   "one_line": "A self-hostable AI kanban and development environment that orchestrates multiple agents across providers, with multi-step workflow pipelines, worktree-isolated execution via local, Docker, SSH or cloud executors, and an integrated terminal, editor and browser workspace.",
    "classes": [
     "terminal orchestrator"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/kdlbs/kandev",
+   "website": "https://kandev.ai",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "AGPL-3.0",
+   "language": "Go",
+   "stars": 1282,
+   "sources": [
+    {
+     "title": "kdlbs/kandev on GitHub",
+     "url": "https://github.com/kdlbs/kandev"
+    },
+    {
+     "title": "Kandev",
+     "url": "https://kandev.ai"
+    }
+   ]
   },
   {
    "name": "Kestra",
@@ -2770,18 +2976,23 @@
   {
    "name": "linklore-mcp",
    "slug": "linklore-mcp",
-   "one_line": "MCP memory component for agents.",
+   "one_line": "An MCP server for project memory in which AI agents record project decisions and lore.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/linklore/linklore-mcp",
+   "website": "https://www.linklore.io",
    "docs": null,
    "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "language": "Python",
+   "stars": 1,
+   "sources": [
+    {
+     "title": "GitHub repository linklore/linklore-mcp",
+     "url": "https://github.com/linklore/linklore-mcp"
+    }
+   ]
   },
   {
    "name": "LobeHub",
@@ -2979,50 +3190,73 @@
   {
    "name": "mcp-memory-service",
    "slug": "mcp-memory-service",
-   "one_line": "MCP memory service for agents.",
+   "one_line": "A persistent memory service for Claude and agent pipelines that provides semantic memory with a vector store, REST API, MCP interface and web UI.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/doobidoo/mcp-memory-service",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 2205,
+   "sources": [
+    {
+     "title": "GitHub repository doobidoo/mcp-memory-service",
+     "url": "https://github.com/doobidoo/mcp-memory-service"
+    }
+   ]
   },
   {
    "name": "Mem0",
    "slug": "mem0",
-   "one_line": "Memory layer for AI agents.",
+   "one_line": "A memory layer that extracts salient facts from conversations into per-user and per-agent stores using vector and optional graph storage, exposed through add and search APIs and an MCP server, with an open-source core and a hosted platform.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/mem0ai/mem0",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": 70323,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 70374,
+   "sources": [
+    {
+     "title": "GitHub repository mem0ai/mem0",
+     "url": "https://github.com/mem0ai/mem0"
+    },
+    {
+     "title": "YouTube video m4ZnZXlOOYM (Mem0 tutorial cited in research)",
+     "url": "https://www.youtube.com/watch?v=m4ZnZXlOOYM"
+    },
+    {
+     "title": "YouTube video n4GPdsQnHqc (Mem0-style system rebuild cited in research)",
+     "url": "https://www.youtube.com/watch?v=n4GPdsQnHqc"
+    }
+   ]
   },
   {
    "name": "memmesh",
    "slug": "memmesh",
-   "one_line": "Memory component for agents, from ThinkfleetAI.",
+   "one_line": "A local-first Rust memory engine described as persistent, self-improving memory for AI agents.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/ThinkfleetAI/memmesh",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "Rust",
+   "stars": 334,
+   "sources": [
+    {
+     "title": "GitHub repository ThinkfleetAI/memmesh",
+     "url": "https://github.com/ThinkfleetAI/memmesh"
+    }
+   ]
   },
   {
    "name": "Memoh",
@@ -3057,66 +3291,98 @@
   {
    "name": "Memori",
    "slug": "memori",
-   "one_line": "Memory layer for agents.",
+   "one_line": "An LLM-agnostic memory infrastructure layer that turns agent execution and conversation into structured, persistent state stored in SQL databases.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/MemoriLabs/Memori",
-   "website": null,
+   "website": "https://memorilabs.ai",
    "docs": null,
    "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "language": "Python",
+   "stars": 18445,
+   "sources": [
+    {
+     "title": "GitHub repository MemoriLabs/Memori",
+     "url": "https://github.com/MemoriLabs/Memori"
+    }
+   ]
   },
   {
    "name": "memory-lancedb-pro",
    "slug": "memory-lancedb-pro",
-   "one_line": "Memory component for agents using LanceDB, from CortexReach.",
+   "one_line": "An OpenClaw plugin providing enhanced LanceDB long-term memory with hybrid vector and BM25 retrieval, cross-encoder reranking, multi-scope isolation and a management CLI.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/CortexReach/memory-lancedb-pro",
    "website": null,
    "docs": null,
    "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "language": "JavaScript",
+   "stars": 4440,
+   "sources": [
+    {
+     "title": "GitHub repository CortexReach/memory-lancedb-pro",
+     "url": "https://github.com/CortexReach/memory-lancedb-pro"
+    }
+   ]
   },
   {
    "name": "memU",
    "slug": "memu",
-   "one_line": "Memory component for agents.",
+   "one_line": "A personal memory system for agents that organises memory into files and categories agents can read like a filesystem, positioned for always-on proactive agents.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/NevaMind-AI/memU",
-   "website": null,
+   "website": "https://memu.pro",
    "docs": null,
    "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "language": "Python",
+   "stars": 14669,
+   "sources": [
+    {
+     "title": "GitHub repository NevaMind-AI/memU",
+     "url": "https://github.com/NevaMind-AI/memU"
+    },
+    {
+     "title": "Product site memu.pro cited in research",
+     "url": "https://memu.pro"
+    },
+    {
+     "title": "YouTube video D90P0E3Lvws (memU deep-dive cited in research)",
+     "url": "https://www.youtube.com/watch?v=D90P0E3Lvws"
+    }
+   ]
   },
   {
    "name": "memvid",
    "slug": "memvid",
-   "one_line": "Memory component for agents.",
+   "one_line": "A memory layer that encodes text chunks into QR-code video frames in a single MP4 file, with semantic search over an index extracted from the frames.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/memvid/memvid",
+   "website": "https://www.memvid.com",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "Rust",
+   "stars": 17458,
+   "sources": [
+    {
+     "title": "GitHub repository memvid/memvid",
+     "url": "https://github.com/memvid/memvid"
+    },
+    {
+     "title": "YouTube video MQi6oeFa2ks (official Memvid video cited in research)",
+     "url": "https://www.youtube.com/watch?v=MQi6oeFa2ks"
+    }
+   ]
   },
   {
    "name": "Meta Muse",
@@ -3226,19 +3492,28 @@
   {
    "name": "mission-control",
    "slug": "mission-control",
-   "one_line": "Dashboard for controlling multi-agent teams.",
+   "one_line": "A self-hosted control plane for dispatching tasks to and inspecting agent runtimes, with panels for tasks, agents, skills, logs, tokens, memory, security, cron, alerts, webhooks and pipelines, backed by SQLite.",
    "classes": [
     "control plane",
     "GUI cockpit"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/builderz-labs/mission-control",
-   "website": null,
+   "website": "https://mc.builderz.dev",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 6569,
+   "sources": [
+    {
+     "title": "builderz-labs/mission-control on GitHub",
+     "url": "https://github.com/builderz-labs/mission-control"
+    },
+    {
+     "title": "Builderz Labs Mission Control alternatives comparison",
+     "url": "https://builderz.dev/blog/mission-control-ai-agents-alternatives"
+    }
+   ]
   },
   {
    "classes": [
@@ -3274,18 +3549,31 @@
   {
    "name": "Moltworker",
    "slug": "moltworker",
-   "one_line": "Tool for running OpenClaw on Cloudflare Workers.",
+   "one_line": "A deployment adapter that runs a standard OpenClaw Gateway in a Cloudflare Sandbox container behind a Worker, with R2 snapshot persistence and cron wake-ups.",
    "classes": [
     "gateway"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/cloudflare/moltworker",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "stars": 9942,
+   "sources": [
+    {
+     "title": "cloudflare/moltworker on GitHub",
+     "url": "https://github.com/cloudflare/moltworker"
+    },
+    {
+     "title": "Cloudflare blog: Moltworker, a self-hosted personal AI agent",
+     "url": "https://blog.cloudflare.com/moltworker-self-hosted-ai-agent"
+    },
+    {
+     "title": "Cloudflare Containers pricing",
+     "url": "https://developers.cloudflare.com/containers/pricing"
+    }
+   ]
   },
   {
    "name": "Multica",
@@ -3664,34 +3952,52 @@
   {
    "name": "OmniRoute",
    "slug": "omniroute",
-   "one_line": "LLM gateway with an OpenAI-compatible endpoint routing to many providers.",
+   "one_line": "Self-hosted LLM gateway with an OpenAI-compatible endpoint that routes to many providers, with model-combination fallback strategies, format translation, and usage, quota and cost analytics.",
    "classes": [
     "gateway"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/cheaper-inference/OmniRoute",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": 93546,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 93580,
+   "sources": [
+    {
+     "title": "OmniRoute GitHub repository",
+     "url": "https://github.com/cheaper-inference/OmniRoute"
+    },
+    {
+     "title": "Claude Code legal and compliance",
+     "url": "https://code.claude.com/docs/en/legal-and-compliance"
+    }
+   ]
   },
   {
    "name": "OneCLI",
    "slug": "onecli",
-   "one_line": "Command sandbox / gateway platform recorded in the scan as a gateway and egress layer for agent setups.",
+   "one_line": "Open-source credential vault and egress gateway for AI agents: agents use scoped session tokens while the gateway injects real keys on outbound requests to connected services.",
    "classes": [
     "gateway"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/onecli/onecli",
+   "website": "https://onecli.sh",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "stars": 3687,
+   "sources": [
+    {
+     "title": "OneCLI website",
+     "url": "https://onecli.sh"
+    },
+    {
+     "title": "OneCLI GitHub repository",
+     "url": "https://github.com/onecli/onecli"
+    }
+   ]
   },
   {
    "name": "Open Duet",
@@ -3918,18 +4224,23 @@
   {
    "name": "OpenHarness",
    "slug": "openharness",
-   "one_line": "Manager for agent sessions, recorded under the name Harness.",
+   "one_line": "A native app, CLI and per-machine daemon that runs coding agents in real tmux panes across multiple machines in one command center, using transcripts and vendor hooks, with a store of domain-specific harnesses.",
    "classes": [
     "terminal orchestrator"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/autonomous-ai/openharness",
-   "website": null,
+   "website": "https://www.autonomous.ai/harness",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 1588,
+   "sources": [
+    {
+     "title": "autonomous-ai/openharness on GitHub",
+     "url": "https://github.com/autonomous-ai/openharness"
+    }
+   ]
   },
   {
    "name": "OpenHuman",
@@ -4256,18 +4567,27 @@
   {
    "name": "Paradev",
    "slug": "paradev",
-   "one_line": "Team tool for parallel agent sessions, primarily for Mac.",
+   "one_line": "A desktop app and CLI, formerly named Superset, that orchestrates coding agents in parallel with each task in its own git worktree, with terminals and diff review in one window.",
    "classes": [
     "terminal orchestrator"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/ParadevAI/Paradev",
+   "website": "https://paradev.com",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 17369,
+   "sources": [
+    {
+     "title": "ParadevAI/Paradev on GitHub",
+     "url": "https://github.com/ParadevAI/Paradev"
+    },
+    {
+     "title": "Paradev",
+     "url": "https://paradev.com"
+    }
+   ]
   },
   {
    "name": "Paseo",
@@ -4880,14 +5200,27 @@
    "classes": [
     "other"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/splunk/token-meter",
-   "website": null,
-   "docs": null,
+   "website": "https://splunk.github.io/token-meter/",
+   "docs": "https://splunk.github.io/token-meter/",
    "license": "MIT",
-   "language": null,
-   "stars": null,
-   "sources": []
+   "language": "Python",
+   "stars": 164,
+   "sources": [
+    {
+     "title": "Splunk token-meter GitHub repository",
+     "url": "https://github.com/splunk/token-meter"
+    },
+    {
+     "title": "Token Meter website",
+     "url": "https://splunk.github.io/token-meter/"
+    },
+    {
+     "title": "Token Meter: A Live Cost Meter for Your Coding Agents — Splunk blog",
+     "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/token-meter-a-live-cost-meter-for-your-coding-agents.html"
+    }
+   ]
   },
   {
    "name": "Spynel",
@@ -4973,18 +5306,31 @@
   {
    "name": "Supermemory",
    "slug": "supermemory",
-   "one_line": "Memory API for agents.",
+   "one_line": "A memory and context engine that ingests conversations, documents and links, builds a per-user memory graph, and provides access through an API and MCP server, with a local run mode.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/supermemoryai/supermemory",
    "website": null,
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 32176,
+   "sources": [
+    {
+     "title": "GitHub repository supermemoryai/supermemory",
+     "url": "https://github.com/supermemoryai/supermemory"
+    },
+    {
+     "title": "YouTube video GETMfbGWc0k (Supermemory video cited in research)",
+     "url": "https://www.youtube.com/watch?v=GETMfbGWc0k"
+    },
+    {
+     "title": "YouTube video 0FWMBRlo-II (Supermemory founder video cited in research)",
+     "url": "https://www.youtube.com/watch?v=0FWMBRlo-II"
+    }
+   ]
   },
   {
    "name": "Superpowers",
@@ -5222,18 +5568,27 @@
   {
    "name": "total-agent-memory",
    "slug": "total-agent-memory",
-   "one_line": "Memory component for agents.",
+   "one_line": "Persistent local memory for AI coding agents, provided as a local MCP memory system for tools such as Claude Code.",
    "classes": [
     "memory component"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
+   "depth": "full",
+   "github": "https://github.com/vbcherepanov/total-agent-memory",
+   "website": "https://totalmemory.dev",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "MIT",
+   "language": "Python",
+   "stars": 79,
+   "sources": [
+    {
+     "title": "GitHub repository vbcherepanov/total-agent-memory",
+     "url": "https://github.com/vbcherepanov/total-agent-memory"
+    },
+    {
+     "title": "YouTube video Cbip0shdTdA (author walkthrough cited in research)",
+     "url": "https://www.youtube.com/watch?v=Cbip0shdTdA"
+    }
+   ]
   },
   {
    "name": "usagectl",
@@ -5242,14 +5597,23 @@
    "classes": [
     "other"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/understudylabs/usagectl",
    "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "docs": "https://pypi.org/project/usagectl/",
+   "license": "MIT",
+   "language": "Python",
+   "stars": 1,
+   "sources": [
+    {
+     "title": "usagectl on PyPI",
+     "url": "https://pypi.org/project/usagectl/"
+    },
+    {
+     "title": "usagectl GitHub repository",
+     "url": "https://github.com/understudylabs/usagectl"
+    }
+   ]
   },
   {
    "classes": [
@@ -5311,19 +5675,28 @@
   {
    "name": "Vibe Kanban",
    "slug": "vibe-kanban",
-   "one_line": "Kanban board layered over coding agents.",
+   "one_line": "A kanban board layered over coding agents, with a Rust backend and React UI, where each card dispatches to a workspace with its own git worktree, branch, terminal and dev server, followed by diff review and pull-request creation.",
    "classes": [
     "control plane",
     "GUI cockpit"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/BloopAI/vibe-kanban",
-   "website": null,
+   "website": "https://www.vibekanban.com/",
    "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "license": "Apache-2.0",
+   "language": "Rust",
+   "stars": 28978,
+   "sources": [
+    {
+     "title": "BloopAI/vibe-kanban on GitHub",
+     "url": "https://github.com/BloopAI/vibe-kanban"
+    },
+    {
+     "title": "Vibe Kanban guide on everpod.ai",
+     "url": "https://everpod.ai/guides/vibe-kanban"
+    }
+   ]
   },
   {
    "name": "W&B Weave",

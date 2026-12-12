@@ -1046,13 +1046,13 @@
    "classes": [
     "bot workspace"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/block/buzz",
    "website": null,
    "docs": null,
    "license": "Apache-2.0",
    "language": "Rust",
-   "stars": 18000,
+   "stars": 38060,
    "sources": []
   },
   {
@@ -2157,7 +2157,7 @@
    "classes": [
     "meta-harness"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": null,
    "website": null,
    "docs": null,
@@ -2707,7 +2707,7 @@
     "autonomous agent",
     "memory component"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/khoj-ai/khoj",
    "website": null,
    "docs": null,
@@ -4179,7 +4179,7 @@
     "autonomous agent",
     "terminal orchestrator"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/anomalyco/opencode",
    "website": null,
    "docs": null,
@@ -4326,7 +4326,7 @@
    "classes": [
     "meta-harness"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": null,
    "website": null,
    "docs": null,
@@ -4800,7 +4800,7 @@
     "control plane",
     "meta-harness"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": null,
    "website": null,
    "docs": null,
@@ -5184,7 +5184,7 @@
    "classes": [
     "meta-harness"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": null,
    "website": null,
    "docs": null,
@@ -5924,6 +5924,294 @@
    "license": null,
    "language": null,
    "stars": 1171,
+   "sources": []
+  },
+  {
+   "name": "DeepSeek Harness",
+   "slug": "deepseek-harness",
+   "one_line": "Coding-agent harness from DeepSeek AI that composes an agent from plugins around an event-sourced session core; model-neutral.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "full",
+   "github": "https://github.com/deepseek-ai/deepseek-harness",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 293662,
+   "sources": []
+  },
+  {
+   "name": "Prime Agent",
+   "slug": "prime-agent",
+   "one_line": "Self-improving agent harness from Prime Intellect for coding workflows and long-running autonomous tasks; refinements are kept as versioned supplemental state.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "full",
+   "github": "https://github.com/PrimeIntellect-ai/prime-agent",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Rust",
+   "stars": 23099,
+   "sources": []
+  },
+  {
+   "name": "OpenSquilla",
+   "slug": "opensquilla",
+   "one_line": "Self-hosted personal agent with a modular core, sandboxed tool execution, file-based memory and a learned model router.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/TokenRhythm/opensquilla",
+   "website": "https://opensquilla.ai",
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 7182,
+   "sources": []
+  },
+  {
+   "name": "DeerFlow",
+   "slug": "deerflow",
+   "one_line": "SuperAgent harness from ByteDance with sandboxes, memory, skills and sub-agent orchestration; version 2.0 is a full rewrite of the original deep-research codebase.",
+   "classes": [
+    "meta-harness"
+   ],
+   "depth": "full",
+   "github": "https://github.com/bytedance/deer-flow",
+   "website": "https://deerflow.tech",
+   "docs": null,
+   "license": "MIT",
+   "language": "Python",
+   "stars": 86379,
+   "sources": []
+  },
+  {
+   "name": "GenericAgent",
+   "slug": "genericagent",
+   "one_line": "Self-evolving computer-use agent that grows a library of skills and procedures in its memory layer as it works.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/lsdefine/GenericAgent",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Python",
+   "stars": 14558,
+   "sources": []
+  },
+  {
+   "name": "Happy",
+   "slug": "happy",
+   "one_line": "Mobile and web client for steering coding-agent sessions from a phone, with an optional self-hosted relay server.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/slopus/happy",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 25051,
+   "sources": []
+  },
+  {
+   "name": "Cindy",
+   "slug": "cindy",
+   "one_line": "Desktop application from XD Inc. that hosts multiple agent harnesses behind one interface; the clients are open source, the backend is not.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/makecindy/cindy",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": null,
+   "stars": 11196,
+   "sources": []
+  },
+  {
+   "name": "tuios",
+   "slug": "tuios",
+   "one_line": "Terminal workspace that tracks the state of multiple coding agents and routes approvals through an inbox.",
+   "classes": [
+    "terminal orchestrator"
+   ],
+   "depth": "full",
+   "github": "https://github.com/Gaurav-Gosain/tuios",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Go",
+   "stars": 6960,
+   "sources": []
+  },
+  {
+   "name": "hapi",
+   "slug": "hapi",
+   "one_line": "Self-hosted tool for controlling coding agents from a phone, with approval prompts answerable in chat.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/tiann/hapi",
+   "website": null,
+   "docs": null,
+   "license": "AGPL-3.0",
+   "language": "TypeScript",
+   "stars": 5607,
+   "sources": []
+  },
+  {
+   "name": "Zeron",
+   "slug": "zeron",
+   "one_line": "Desktop and mobile client for running and supervising coding agents, synchronised through an account cloud.",
+   "classes": [
+    "GUI cockpit"
+   ],
+   "depth": "full",
+   "github": "https://github.com/zeronsh/zeron",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Rust",
+   "stars": 3918,
+   "sources": []
+  },
+  {
+   "name": "GBrain",
+   "slug": "gbrain",
+   "one_line": "Shared memory for agents over plain Markdown notes, with wikilinks and frontmatter compiled into a typed knowledge graph.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "full",
+   "github": "https://github.com/garrytan/gbrain",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 34234,
+   "sources": []
+  },
+  {
+   "name": "EverOS",
+   "slug": "everos",
+   "one_line": "Memory system for agents that distils conversations into structured, retrievable memory; offered as an API, a library and an MCP server.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "full",
+   "github": "https://github.com/EverMind-AI/EverOS",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 14085,
+   "sources": []
+  },
+  {
+   "name": "MemOS",
+   "slug": "memos",
+   "one_line": "Memory operating system for agents, providing unified memory storage, retrieval and scheduling across tasks.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "full",
+   "github": "https://github.com/MemTensor/MemOS",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 12623,
+   "sources": []
+  },
+  {
+   "name": "Honcho",
+   "slug": "honcho",
+   "one_line": "Memory and user-modelling service for agents that builds representations of users from conversation history.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "full",
+   "github": "https://github.com/plastic-labs/honcho",
+   "website": null,
+   "docs": null,
+   "license": "AGPL-3.0",
+   "language": "Python",
+   "stars": 8469,
+   "sources": []
+  },
+  {
+   "name": "MemPalace",
+   "slug": "mempalace",
+   "one_line": "Verbatim long-term memory store for agents that keeps full conversation text and retrieves it without LLM summarisation.",
+   "classes": [
+    "memory component"
+   ],
+   "depth": "full",
+   "github": "https://github.com/MemPalace/mempalace",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Python",
+   "stars": 60915,
+   "sources": []
+  },
+  {
+   "name": "LoopX",
+   "slug": "loopx",
+   "one_line": "Harness-neutral control plane for long-running agents: work quotas, quality receipts bound to diffs, and reviewer workflows.",
+   "classes": [
+    "control plane"
+   ],
+   "depth": "full",
+   "github": "https://github.com/loopx-project/loopx",
+   "website": null,
+   "docs": null,
+   "license": "Apache-2.0",
+   "language": "Python",
+   "stars": 6849,
+   "sources": []
+  },
+  {
+   "name": "BitFun",
+   "slug": "bitfun",
+   "one_line": "Desktop agent with coding modes and a Personal Assistants subsystem: per-assistant workspaces, persona files, memory and scheduled routines.",
+   "classes": [
+    "autonomous agent"
+   ],
+   "depth": "full",
+   "github": "https://github.com/openBitFun/OpenBitFun",
+   "website": null,
+   "docs": null,
+   "license": "MIT",
+   "language": "Rust",
+   "stars": 4799,
+   "sources": []
+  },
+  {
+   "name": "Obsidian",
+   "slug": "obsidian",
+   "one_line": "Local-first Markdown knowledge application with a large community plugin ecosystem; notes are plain files, the core application is closed source.",
+   "classes": [
+    "other"
+   ],
+   "depth": "full",
+   "github": null,
+   "website": "https://obsidian.md",
+   "docs": null,
+   "license": "Proprietary",
+   "language": null,
+   "stars": null,
    "sources": []
   }
  ]

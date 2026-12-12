@@ -635,19 +635,28 @@
   {
    "name": "Archon",
    "slug": "archon",
-   "one_line": "Workflow / control framework for agent development.",
+   "one_line": "Workflow orchestration framework for AI coding agents: workflows are authored as configuration files and executed by a server with a web UI and CLI, driving agent CLIs such as Claude Code and Codex through defined steps with human approval points; run state is stored in SQLite or Postgres.",
    "classes": [
     "control plane",
     "meta-harness"
    ],
-   "depth": "scan",
+   "depth": "full",
    "github": "https://github.com/coleam00/Archon",
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "website": "https://archon.diy",
+   "docs": "https://archon.diy/docs/",
+   "license": "MIT",
+   "language": "TypeScript",
+   "stars": 24100,
+   "sources": [
+    {
+     "title": "The True Power of AI Coding - Build Your OWN Workflows (Full Guide)",
+     "url": "https://www.youtube.com/watch?v=mHBk8Z7Exag"
+    },
+    {
+     "title": "The OFFICIAL Archon Guide - 10x Your AI Coding Workflow",
+     "url": "https://www.youtube.com/watch?v=DMXyDpnzNpY"
+    }
+   ]
   },
   {
    "name": "Arize Phoenix",
@@ -877,35 +886,53 @@
   {
    "name": "bmad-loop",
    "slug": "bmad-loop",
-   "one_line": "Runner that executes BMAD stories with tests and model review.",
+   "one_line": "Deterministic Python runner that executes BMAD stories end to end: for each story it starts a fresh CLI agent session (Claude Code, Codex and other adapters), then runs verification commands, a fresh-context review session and a local commit, with retries, escalation parking and waits for usage-limit resets; progress is tracked on a single-writer sprint-status board.",
    "classes": [
     "control plane",
     "meta-harness"
    ],
-   "depth": "scan",
-   "github": null,
+   "depth": "full",
+   "github": "https://github.com/bmad-code-org/bmad-loop",
    "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "docs": "https://github.com/bmad-code-org/bmad-loop/tree/main/docs",
+   "license": "MIT",
+   "language": "Python",
+   "stars": 211,
+   "sources": [
+    {
+     "title": "BMad Goes Autonomous: I Tested BMad Loop on a Real App",
+     "url": "https://www.youtube.com/watch?v=8n74Zpr4Tuc"
+    }
+   ]
   },
   {
    "name": "BMAD-METHOD",
    "slug": "bmad-method",
-   "one_line": "Software development framework for agent-driven projects, with the bmad-loop runner.",
+   "one_line": "Agile AI-driven development method installed into existing coding-agent hosts (Claude Code, Codex, Cursor and others): agent personas, skills and workflows that take a project from brief to PRD, architecture, epics and stories, with planning state kept in files; the method plans and specifies, while execution is delegated to the host or to its companion runner bmad-loop.",
    "classes": [
     "meta-harness"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "depth": "full",
+   "github": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "website": "https://bmadcode.com",
+   "docs": "https://docs.bmad-method.org",
+   "license": "MIT",
+   "language": "Python",
+   "stars": 56556,
+   "sources": [
+    {
+     "title": "The BMad Method for Java Developers | Live Coding a Quarkus Personal Finance Tracker",
+     "url": "https://www.youtube.com/watch?v=Gki9fAlefyw"
+    },
+    {
+     "title": "BMAD v6 : The Future of Coding.",
+     "url": "https://www.youtube.com/watch?v=Zo6_d_xdgRY"
+    },
+    {
+     "title": "BMAD est déjà inutile... Opus 4.5 l'a tuée",
+     "url": "https://www.youtube.com/watch?v=SIIlp63oU8M"
+    }
+   ]
   },
   {
    "name": "Braintrust",
@@ -2111,18 +2138,31 @@
   {
    "name": "GSD Core",
    "slug": "gsd-core",
-   "one_line": "Development framework for coding agents.",
+   "one_line": "Spec-driven development framework that sits on top of existing coding agents (Claude Code, Codex, OpenCode, Hermes and others): markdown workflow commands and subagent personas run a discuss, plan, execute, verify and ship phase cycle, with all project state kept in a file-based .planning/ directory; distributed as an npm package.",
    "classes": [
     "meta-harness"
    ],
-   "depth": "scan",
-   "github": null,
-   "website": null,
-   "docs": null,
-   "license": null,
-   "language": null,
-   "stars": null,
-   "sources": []
+   "depth": "full",
+   "github": "https://github.com/open-gsd/gsd-core",
+   "website": "https://opengsd.net",
+   "docs": "https://opengsd.net/docs",
+   "license": "MIT",
+   "language": "JavaScript",
+   "stars": 12219,
+   "sources": [
+    {
+     "title": "GSD Core Explained: Is It Right for You? (Spec-Driven AI Coding, Fit Check)",
+     "url": "https://www.youtube.com/watch?v=P7dHN8wjTvI"
+    },
+    {
+     "title": "GSD for Claude Code: is it worth the hype?",
+     "url": "https://www.youtube.com/watch?v=2I5JuYjupbA"
+    },
+    {
+     "title": "GSD vs OpenSpec: Speed, Tokens, and Code Quality",
+     "url": "https://www.youtube.com/watch?v=6FRk19CZSBY"
+    }
+   ]
   },
   {
    "name": "harness2",
